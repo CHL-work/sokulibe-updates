@@ -1,0 +1,66 @@
+{
+  "payload": {
+    "schema": 1,
+    "revision": 1,
+    "published": "2026-12-24",
+    "expires": "2031-01-01",
+    "notice": {
+      "ja": {
+        "label": "個人リメイク版　お知らせ",
+        "title": "おかえりなさい！",
+        "intro": "『蒼空のリベラシオン』個人リメイク版は、非公式のファン作品です。\nマルチプレイ用のサーバーも私が個人で運営しています。",
+        "detail": "当時の32ビット版を解析し、Android向けに64ビット版を一から作り直しました。\n解析に使ったデータに欠損があり、一部のステージと数人のキャラクターは未収録です。",
+        "bugs": "不具合が残っている場合があります。ご報告はこちらへ",
+        "data": "当時のゲームデータが端末に残っている方は、ぜひご連絡ください",
+        "closing": "もう一度、この空での冒険をお楽しみください！",
+        "news": "お知らせは自動で更新されます。オフラインでも「ひとりで」遊べます。"
+      },
+      "zh-HK": {
+        "label": "個人重製版　公告",
+        "title": "歡迎返嚟！",
+        "intro": "《蒼空のリベラシオン》個人重製版係我自己製作嘅非官方版本。\n多人遊戲嘅伺服器亦係由我自己營運。",
+        "detail": "我用逆向工程分析咗當年嘅 32 位元版，再為 Android 由頭重製咗 64 位元版。\n由於搵得返嘅遊戲資料唔齊，部分關卡同幾位角色暫時未能收錄。",
+        "bugs": "遊戲可能仲有問題，遇到嘅話請電郵畀我",
+        "data": "如果你部手機仲有當年嘅遊戲資料，請聯絡我",
+        "closing": "玩得開心",
+        "news": "公告會自動更新。冇網絡都可以照玩單人模式。"
+      },
+      "en": {
+        "label": "Personal Remake",
+        "title": "Welcome back!",
+        "intro": "I made this unofficial remake of Sokulibe as a fan.\nI also run the multiplayer server myself.",
+        "detail": "I reverse-engineered the original 32-bit game and rebuilt it for 64-bit Android.\nThe backup was incomplete, so some stages and a few characters are missing.",
+        "bugs": "Found a bug? Please email me a description.",
+        "data": "Still have the original game data on your phone? Please get in touch.",
+        "closing": "Enjoy the game!",
+        "news": "News updates automatically. You can play solo even when offline."
+      }
+    },
+    "footer": {
+      "image": "christmas",
+      "until": null,
+      "alt": "Merry Christmas."
+    },
+    "releases": {
+      "windows": {
+        "version": "0.16.29",
+        "notes": {
+          "ja": "お知らせの自動更新に対応しました。ゲームを終了してから新版を起動してください。",
+          "zh-HK": "支援自動更新公告。請先關閉遊戲，再開啟新版。",
+          "en": "Adds automatic news updates. Close the game before launching the new version."
+        }
+      },
+      "android": {
+        "version": "2.1.6-arm64.46",
+        "versionCode": 93,
+        "notes": {
+          "ja": "お知らせの自動更新に対応しました。今後、APKの更新が必要な場合はゲーム内でお知らせします。",
+          "zh-HK": "支援自動更新公告。日後需要更新 APK 時，遊戲入面會有提示。",
+          "en": "Adds automatic news updates. When a new APK is needed, a notice will appear in the game."
+        }
+      }
+    },
+    "eventReleaseDates": {}
+  },
+  "signature": "+/Oyr4ccWLlWmwalc8dBFaSizw/cvfwtBy7qt8qTHSSsBmBZwJNWVyM8XHGKggWhlEaU4HvT1xmWo6Cv47NAAw=="
+}
