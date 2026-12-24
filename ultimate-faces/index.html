@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ja" data-gallery-site>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>蒼空のリベラシオン　★4 奥義の表情図鑑</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c263f;--red:#923343;--line:#d8c7a9;--muted:#726450;--gold:#f3d693;--paper:#f7f3ea;--serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 "Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}select{max-width:238px}button:disabled{cursor:default;opacity:.55}button{appearance:none;padding:0;border:0;background:none}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1c77bc;outline-offset:2px}
+.wrap{max-width:1530px;width:92%;margin:auto}
+header{background:#131a33;color:#fff8e9;position:relative;overflow:hidden;border-bottom:3px solid #bb9659}
+header .wrap{position:relative;isolation:isolate;display:flex;align-items:center;min-height:208px;padding-block:30px}
+header .wrap:before{content:"";position:absolute;inset:0 -8%;z-index:-2;background:radial-gradient(ellipse 28% 125% at 74% 44%,#d88692,#773452 47%,transparent 100%),linear-gradient(110deg,#121c34,#242c49 34%,#33223f 55%,#171932 83%)}
+header .wrap:after{content:"";position:absolute;inset:0 -10%;z-index:-1;background:linear-gradient(98deg,#131a33 4%,transparent 30%,transparent 75%,#131a33 93%)}
+.brand{font:600 14px var(--serif);color:var(--gold);letter-spacing:.16em;display:flex;align-items:center;gap:14px}
+.brand span{font:16px Georgia;letter-spacing:.1em}.brand:before{content:"";width:43px;height:1px;background:#cfac6d}
+h1{font:bold clamp(32px,3.6vw,52px)/1.45 var(--serif);letter-spacing:.09em;margin:8px 0}
+header p{margin:0;font-size:14px;color:#efe9da}
+#lead{position:absolute;right:0;top:0;bottom:0;width:56%;z-index:-2;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 32%,#000 82%,transparent)}
+#lead img{position:absolute;top:50%;left:54%;transform:translate(-50%,-51%);width:min(100%,645px);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+#heroLink{position:absolute;bottom:15px;right:1%;border:1px solid #d6bf8f88;color:#f9e3b0;background:#191a31cf;font-size:13px;border-radius:30px;padding:5px 16px;letter-spacing:.06em}
+#heroLink:hover{border-color:var(--gold);background:#242444}
+nav{position:sticky;top:0;z-index:3;background:#fffdf7f7;border-bottom:1px solid var(--line);box-shadow:0 3px 9px #28213009}
+nav .wrap,.filters,.tools,.meta,.row,.actions,.steps,.headline{display:flex;align-items:center;gap:10px}
+nav .wrap,.meta,.row,.steps,.headline{justify-content:space-between}
+nav .wrap{padding-block:13px;flex-wrap:wrap}
+.filters{max-width:100%;gap:5px;overflow:auto;scrollbar-width:none}.filters button,.action{white-space:nowrap;padding:8px 15px;border-radius:7px;font-size:14px;font-weight:600}
+.filters button:hover,.action:hover{background:#efe9df}.filters [aria-pressed=true],.filters [aria-pressed=true]:hover{background:var(--ink);color:white}
+#shortlist{color:var(--red)}#shortlist[aria-pressed=true]{background:var(--red);color:white}
+input,select,.action{background:#fffefa;border:1px solid #d7cab5;border-radius:7px;padding:8px 11px;font-size:14px}
+.tools{gap:8px}input{width:clamp(220px,20vw,336px);max-width:100%}
+.meta{padding:19px 0 13px;color:var(--muted);font-size:13px;flex-wrap:wrap}.meta strong{color:var(--ink);font-size:16px}.meta span{margin-left:12px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(258px,100%),1fr));gap:18px}
+.card{box-shadow:0 3px 8px #3823180a;background:#fffefa;position:relative;border-radius:11px;border:1px solid #ddcfb6;overflow:hidden;transition:box-shadow .16s}
+.card:hover,.card:focus-within{box-shadow:0 4px 15px #52391826;border-color:#a9854b}
+.choose{width:100%;text-align:left;display:block}.choose:focus-visible{outline-offset:-3px}
+.face{display:block;position:relative;overflow:hidden;aspect-ratio:3/2;background:radial-gradient(ellipse at 50% 95%,#c6a781,#565270 63%,#282b44)}
+.face i,.face img{position:absolute;display:block;max-width:none}.face i{overflow:hidden}.face img{mask-mode:luminance;mask-size:100% 100%;mask-repeat:no-repeat}
+.火{background:radial-gradient(ellipse at 50% 90%,#eeb46d,#924156 72%,#401f3c)}.水{background:radial-gradient(ellipse at 50% 90%,#99e2f5,#3e6695 72%,#212e57)}
+.地{background:radial-gradient(ellipse at 50% 90%,#d4df96,#4c827a 72%,#193c41)}.光{background:radial-gradient(ellipse at 50% 90%,#fff6d9,#ce9a59 72%,#614731)}
+.闇{background:radial-gradient(ellipse at 50% 90%,#c7afe2,#674876 72%,#342445)}
+.fav{background:#17172cba;color:white;width:33px;height:33px;border-radius:50%;font:23px/1 Arial;display:grid;place-items:center}
+.card .fav{position:absolute;right:9px;top:9px}.fav.on,.fav:hover{color:white;background:#ae3251}
+.detail{padding:11px 14px 13px;display:block}.name{font:700 19px/1.6 var(--serif);overflow-wrap:anywhere}
+.code{font:600 14px/1.5 Consolas,monospace;letter-spacing:.03em;color:#833c3b;white-space:nowrap}
+.variant{display:block;margin-top:4px;color:#574d40;font-size:13px}
+.kind{color:#63543c;background:#f0e9d9;border-radius:4px;margin-right:7px;padding:2px 5px;font-size:12px;white-space:nowrap}
+[data-kind=scene] .kind{background:#eee5ed;color:#783457}
+.flag{position:absolute;left:8px;top:9px;border-radius:4px;font-size:11px;letter-spacing:.03em;background:#1b1f34dc;padding:3px 7px;color:#fff2c9}
+.empty{grid-column:1/-1;text-align:center;padding:60px 10px;color:var(--muted)}
+footer{padding:38px 0 60px;color:#594f44;font-size:14px}summary{cursor:pointer;font-weight:700}
+dialog{color:inherit;border:1px solid #bd995e;border-radius:14px;padding:0;background:#fffdf7;width:min(795px,95vw);max-height:94dvh;box-shadow:0 12px 70px #10112488;overscroll-behavior:contain}
+dialog::backdrop{background:#141627c9}body:has(dialog[open]){overflow:hidden}
+.headline,.steps{padding:13px 20px}.headline{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffdf7;z-index:1}
+#detailTitle{font:700 22px/1.4 var(--serif);margin:0}.headline .code{font-size:18px}
+#close{font:28px/1 sans-serif;padding:3px 5px}.steps{border-top:1px solid var(--line);gap:6px;flex-wrap:wrap}
+#detailFace{background:#24243b}#detailFace .face{margin:auto;width:min(100%,62vh)}#detailFace .face:after{content:"";inset:0;position:absolute;box-shadow:inset 0 0 0 1px #dfc0874f}
+#desc{padding:13px 20px;color:var(--muted);font-size:13px}#desc b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.primary,.primary:hover{color:white;background:var(--red);border-color:var(--red)}
+#preview{position:relative;aspect-ratio:100/24.3;overflow:hidden;color:#fff7df;container-type:inline-size;background:#1e1a34;border-block:2px solid #b1874d}
+#preview .face{position:absolute;top:50%;transform:translateY(-50%);width:65%;left:38%}
+#preview:after{content:"";position:absolute;inset:0;background:linear-gradient(102deg,#12162d,#202347 30%,#39183be8 40%,transparent 61%)}
+#preview b{width:49%;text-align:center;position:absolute;top:50%;transform:translateY(-50%);z-index:1;font:bold 4.9cqw/1.5 var(--serif);text-shadow:0 1px 1px #784427}
+#preview small{display:block;color:var(--gold);letter-spacing:.18em;font-size:2.1cqw}
+
+[hidden]{display:none!important}
+@media(max-width:1050px){nav .wrap{gap:8px;padding-block:9px}.tools{width:100%}input{flex:1;width:auto;min-width:70px}.tools select{max-width:45%}.filters button{padding:7px 12px}.wrap{width:94%}#grid{gap:12px;grid-template-columns:repeat(3,1fr)}header p{max-width:50%}}
+@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.meta{font-size:12px;padding:12px 0}.meta span{margin-left:6px}.meta strong{font-size:14px}.meta aside{display:none}.brand{font-size:12px;gap:6px}.brand:before{display:none}.brand span{font-size:12px}header .wrap{min-height:150px;padding-block:18px}header p{font-size:12px;max-width:52%}h1{font-size:clamp(20px,5vw,32px);letter-spacing:.04em}#heroLink{font-size:11px;bottom:8px;padding:3px 9px}#lead img{width:142%;left:59%}#lead{right:-3%;width:56%}
+.detail{padding:8px 9px}.name{font-size:15px}.code,.variant,.kind{font-size:11px}.card .fav{right:5px;top:5px;width:27px;height:27px;font-size:19px}.row{gap:4px;flex-wrap:wrap}.filters button{font-size:13px;padding:6px 8px}.tools input,.tools select{font-size:13px;padding:7px}.flag{font-size:10px;top:6px;left:5px}.headline,.steps,#desc{padding:9px 11px}.action{font-size:13px;padding:7px 9px}#detailTitle{font-size:18px}.headline .code{font-size:15px}.steps .actions{gap:5px}#pos{font-size:12px}.actions{gap:6px}}
+@media(max-width:430px){.filters{gap:2px;width:100%;justify-content:space-between}.filters button{font-size:12px;padding:7px 4px}.wrap{width:95%}.brand{letter-spacing:.02em}.name{font-size:14px}.row{flex-direction:column;align-items:start;gap:0}.detail{padding-block:7px}.variant{margin-top:3px}.meta span{font-size:11px}header p{font-size:11px;max-width:55%}#lead img{left:63%;width:157%}#heroLink{font-size:10px}#pos{font-size:10px}.action{font-size:12px;padding:7px 8px}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div id="lead"></div>
+<div><div class="brand">蒼空のリベラシオン <span>★★★★</span></div>
+<h1>奥義の表情図鑑</h1>
+<p>気になる顔を選ぶと、お知らせの見本と選択番号が表示されます。</p></div>
+<button id="heroLink">ローズ　146-D　›</button>
+</div></header>
+<nav aria-label="絞り込み"><div class="wrap">
+<div class="filters">
+<button data-filter="all" aria-pressed="true">すべて</button><button data-filter="scene">奥義中</button><button data-filter="start">発動時</button><button data-filter="costume">衣装</button><button data-filter="mini">ミニ・資料</button><button id="shortlist" data-filter="fav">♡ 候補</button>
+</div>
+<div class="tools"><input type="search" id="search" placeholder="名前・奥義名・番号で検索" aria-label="名前・奥義名・番号で検索">
+<select aria-label="キャラクターを選択" id="unit"><option value="">全キャラクター</option></select></div>
+</div></nav>
+<main class="wrap">
+<div class="meta"><div id="count" aria-live="polite"></div><aside>♡ で候補に追加　／　画像をクリックして拡大</aside><button class="action" id="reset" hidden>絞り込み解除</button></div>
+<section id="grid" aria-label="奥義の表情一覧"></section>
+<footer><details><summary>収録内容と出典</summary><div id="coverage"></div></details></footer>
+</main>
+<dialog id="detail" aria-labelledby="detailTitle">
+<div class="headline"><div class="actions"><h2 id="detailTitle"></h2><span class="code" id="selected"></span></div><div class="actions"><button id="save" class="fav"></button><button aria-label="閉じる" autofocus id="close">×</button></div></div>
+<div id="detailFace"></div>
+<div id="desc"></div>
+<div id="preview" aria-label="お知らせの見本"><div id="sample"></div><b><small>復活版　お知らせ</small>おかえりなさい！</b></div>
+<div class="steps"><div class="actions"><button class="action" id="prev" aria-label="前の表情">← 前</button><span id="pos"></span><button class="action" id="next" aria-label="次の表情">次 →</button></div>
+<button id="copy" aria-live="polite" class="action primary">番号をコピー</button></div>
+</dialog>
+
+<noscript>ブラウザーで JavaScript を有効にしてください。</noscript>
+<link id="p0" data-src="img/65407f232f6914ad35403a0c15c51859e34628fb8364943f226de9308cd1764a.png">
+<link id="p1" data-src="img/a6046592083ca5e24aabc161b8aa16daa6ded5c7dd8559bf9e7f7eecf141d489.png">
+<link id="p2" data-src="img/03a1a7be067177f61b806592c71a6fa64b4af058f72f035e68c86aac08e1a202.png">
+<link id="p3" data-src="img/f39b6b9799f4f32504d8b8a68cb5e349a428ec995a022c6238081856eea33d4d.png">
+<link id="p4" data-src="img/068b1ee8bef618d807b197a97be1bc076db8f7a573b23f4bbd082c3bc4478d36.png">
+<link id="p5" data-src="img/3a1d4a35a95781e6d638a73c7a57798e98c96fb6017893cc9847b66f534506b6.png">
+<link id="p6" data-src="img/c0d6a07de1fc596b3ad7d7944b16fe3964c613eb3579d0ddcebe2efebeac7038.png">
+<link id="p7" data-src="img/b43728cc098388820097feee0618afbc756b6d5526aec433462f2e7cedb44f1c.png">
+<link id="p8" data-src="img/5666a7e04145bd7f13d3b70bf4742adf92142bebf00ec0a9ccb533fbebe0f312.png">
+<link id="p9" data-src="img/ed77862a76844467b8f6979239e6dbce76ba31d1330cac26d2e5c32516feacac.png">
+<link id="p10" data-src="img/8cc6eb55c1a9dd430892c5a03682436d090d7e79b4ef8d23af5b8d9e66765093.png">
+<link id="p11" data-src="img/06ffc4ec210eb4be043752d09c0ed8c27c6c61d11a7003591b5baf89df86db4a.png">
+<link id="p12" data-src="img/837fc8a7b97998c735b7035a28981dcfb244c246e8254778e17909a47b1bf2be.png">
+<link id="p13" data-src="img/36e22dd46aeb743c5e2949ef32ce87792d30cc2fe160d882c727c67789746630.png">
+<link id="p14" data-src="img/0078b52399f6f75faab9df6bcdee41818a0ee19632cfe33d24670a11d7f7eee4.png">
+<link id="p15" data-src="img/822180719292db22ba5a3963b3a138d22e1a60d53a780f8d241357b5da926c6b.png">
+<link id="p16" data-src="img/bc991f212f72f1018e6b680a167b1da4883e47f2257e1cdd45767f05d9fc21ce.png">
+<link id="p17" data-src="img/d6e52d8fb1d4179b78ba7cf2e9e5b8d0b1377465f97e956474c16bd80616531a.png">
+<link id="p18" data-src="img/c7644de3d42d57c435a6c129f7367a3ccbedfed07b739c972dec6e086b71818c.png">
+<link id="p19" data-src="img/1eb7973675ba1ad02bfda769f6ddeb2f1c68e95be61d3fe3e41198776c45ed15.png">
+<link id="p20" data-src="img/fcf54c202f7250878626fd167e6d1b0d3f82141882b742d45ee85528e71640d5.png">
+<link id="p21" data-src="img/52aa6d85c5c854c22eaf535a5d6942d61b8f2062655ea074bcd107e769bfdd12.png">
+<link id="p22" data-src="img/f69493f73dcd17bfb124a724d6dc41574c4dd1bd97f685fff26ebfbf77d191d1.png">
+<link id="p23" data-src="img/d5e66d93545809d3056d35477fcc3a92ae2a7f5964c8fb1d4d4a2e4f71ae5e12.png">
+<link id="p24" data-src="img/7ec24dc2e7f92ef1a95392e9df322f7ac73a3fa92db4ee0260f4496bc8481ee5.png">
+<link id="p25" data-src="img/198f7c98d4e6936566dcc5f384236d8557a0f50a446d2f5a6ee86f38ad925dd4.png">
+<link id="p26" data-src="img/9606caf1bee4fef5865b207766c45b2ab7abeb8dd9a4ddf93b1b85857a645eed.png">
+<link id="p27" data-src="img/61d518f0dbc0cb9d2454e2dee824059424d692101964b2f9b5798f366f5d474a.png">
+<link id="p28" data-src="img/2796200278abcffe16236fb7bf0a4f22b9c12a44b17cfc761f9e44cbe5295970.png">
+<link id="p29" data-src="img/90ee1c83b52c3578a9f6ddf131ef6d622ba37348e13b069beb2b1ef063d9a973.png">
+<link id="p30" data-src="img/17920f006a5efabe0f4ddae1511e9b03bc8cc76c778e3dc14e4d379efa8f2004.png">
+<link id="p31" data-src="img/70b6c56707d8d865714001879207d855184d0621c891ef447d65e23b628dca70.png">
+<link id="p32" data-src="img/e74a396c35d3914858cd7789e8be97a505c4ef6b34de4c3eed1da166ad3fb86f.png">
+<link id="p33" data-src="img/1556a983620b33058cec44aef53eb2d87dbe6dfe55f504685d27aebff75e7d22.png">
+<link id="p34" data-src="img/46260ea8c1552d30a32b5941e1706f79e13ccac76b63ce13f8c2498c90e474cd.png">
+<link id="p35" data-src="img/793ff0f3233f199690f908d39b5f2b25ed23a17e7c0d4ab472b2033fd5d94044.png">
+<link id="p36" data-src="img/705f756c779bb6741e5a7ce6e48aa774bbbc1fe343c6f518863e36779b2f2594.png">
+<link id="p37" data-src="img/54ff6e9e498e5ac0f8ba97fc93f55debf627bf03d5c16739cae479285dbad46e.png">
+<link id="p38" data-src="img/12ca2ff6c60c4b340d5f031c4adad4e318fa3d09d428497abca59df50610548a.png">
+<link id="p39" data-src="img/7802cd044c0797aab892874499de1b17b3512000766b210584acea64c268cb86.png">
+<link id="p40" data-src="img/0fef28ce4c83c607fe4389c92a2ddcba33e022a3b2405d47dec999c71d5196bc.png">
+<link id="p41" data-src="img/01830e0301cd89b7a0b5644683f8e1199427765854e295748ab7e63e24c909b5.png">
+<link id="p42" data-src="img/b41aaebbd509716b84b6a89a7bc102c5286f6646e6650866ce22d548b5bf3c76.png">
+<link id="p43" data-src="img/839db0092dda69b294ac651a0724708d69d0fae81ebc4daec0a312ce9122e60a.png">
+<link id="p44" data-src="img/c2c7048ed5b333df81b69ffe027f5ea24b76b72b67522dc9b04c7b9253928714.png">
+<link id="p45" data-src="img/51ec81c219cc73bb7ffc46c0c28dbb97efefe5de71193551d1218b48287e25c9.png">
+<link id="p46" data-src="img/c240e04f6dbc34dd8576ff20fdb0025124a409c3f7220c7a70f68d509c7a1e3d.png">
+<link id="p47" data-src="img/d1a127f484ffe22e47a17c5f4c08f57a08509d606bcfe592b7c2f1c71780aa4a.png">
+<link id="p48" data-src="img/b68c7fd0fe93c048e5752f62b5cc45032e22c63335de70a3b330f94ec8e5b102.png">
+<link id="p49" data-src="img/530620976ca70fb36d63aed3433e2b439bd8fd51f6d3b1f70d89d798ebe72365.png">
+<link id="p50" data-src="img/4174e4775404de06bd6e9af83fa2b2eacb6d90105bd323d85dc3ad9ebeaab010.png">
+<link id="p51" data-src="img/ee615ec4c37a00dfce884ae7f93270bcf719b5b136c7e0862189ec361297e9ef.png">
+<link id="p52" data-src="img/aae8f02403e35ef7a58127d3af318d9872e5ae3a263f9aeb5e3989978fba0e5c.png">
+<link id="p53" data-src="img/e1db97c5c049a7c7bc68b4b986c7191a8af3a2d734d55fe28850f44093989e3a.png">
+<link id="p54" data-src="img/247f60480ad2a3e0147e1809ddf129029c77b31c1afcb6be52ee62fbe25c52f4.png">
+<link id="p55" data-src="img/4ae6aca3012bc96b3d4092a23558f5300af4688873e1c97fab354f18c75dcc67.png">
+<link id="p56" data-src="img/fdf1801c5f8e7f0e8360d6c32487a0342ec6d0b0a08c278f9e3a01a4e93fdf4c.png">
+<link id="p57" data-src="img/93b259041161e1bbdd51e5a6dbf6e6ff44e0f0d51c0b4667c63df03b73ffdee7.png">
+<link id="p58" data-src="img/b6f73aff0787ecbfd6562034648cc2e1cc43523e7995eeb48507a6cf0cdc81e1.png">
+<link id="p59" data-src="img/d399402178f692f21a263765dd78d11b58231e5b85ac100bde604d51a7b79c53.png">
+<link id="p60" data-src="img/8a31615b6b2b4e999e17dd9351c56b8987f49990624e4a81d5eeaee2d31e23bc.png">
+<link id="p61" data-src="img/0e80d278b617c959216dec13c1b787a3bac9927ee30e7b17672237fa135a327e.png">
+<link id="p62" data-src="img/f36a48e48a7cf88c4ae4bd391e879cf341ab1430a4ce2c61e89c26a2cdb2268b.png">
+<link id="p63" data-src="img/3c6634f15eac34256526e1d5895d47731c546d5d1ff75d2b4323a29688e54483.png">
+<link id="p64" data-src="img/e6cc2ae3dfbe45de6acf2df03532f4a2a7cc53ee30324d62cff711cc318915db.png">
+<link id="p65" data-src="img/9c966f444b9961e2ac34a53209b16f6649bd9224dbd5906957c9faa88f43bcfe.png">
+<link id="p66" data-src="img/732e7463269ef8e8b8048124da72ac87ce6519937e84b706ac612352f015b510.png">
+<link id="p67" data-src="img/c233c866923dcdec2ee6b654df12e5030887f2c7595e211aec7453fa4277eb2e.png">
+<link id="p68" data-src="img/06653c23737f24b5d98e9b5482b2c882ace255c744f85f02534111788b302f07.png">
+<link id="p69" data-src="img/558581df0b3e29888d8663c2635e038ccc80d481eb06d1eeb06833b5cb2831a4.png">
+<link id="p70" data-src="img/7ae41e2b964510518b1adadb022f07744a9fb73126bff9e48093612b8d4a2985.png">
+<link id="p71" data-src="img/01ededdbd64d1e3129a8916b1c7750d3ea1144ebaad005b5dd6bcc93259539fc.png">
+<link id="p72" data-src="img/ebe48bcdf89d62a178a2debc57779fb105a6826cbde74fc7a4877f09e4f7a82f.png">
+<link id="p73" data-src="img/a089338d50a85be29b982314e99620d86badb8c64d6510d2c084c5ab506b1f47.png">
+<link id="p74" data-src="img/e477aa51975d9bcb13475fad19d61aa86546eacc0d574dcda312e8905572fe6f.png">
+<link id="p75" data-src="img/31c447dd97fe42ddac17520b96edca8e9196e15c9f696d5b40b7bb42851c0adb.png">
+<link id="p76" data-src="img/aed41d9ac9193376c298740757ffa93eddb9a74168b8cfa3d33fa986c03264f5.png">
+<link id="p77" data-src="img/a1fe8a345b3171df68599c883e949a4e01d594556b0442157a91a60d8da31da1.png">
+<link id="p78" data-src="img/84cbf78750d7e6f3effe2dbe31809d3441fba00cefe848867e07370346f046df.png">
+<link id="p79" data-src="img/3e6bf2eeeef8a89687cb769a4b99e6e34f7ca91b5fe4b61c5770dd57f59f1a76.png">
+<link id="p80" data-src="img/13d110cd2fcd2aa7aac8fc20126cbd2f5e1f52c9f7d4a48a590d44999f752206.png">
+<link id="p81" data-src="img/1f3e7e377a61e434d1ca1ea30fe6310485addaea42b3fc4894a613372459d179.png">
+<link id="p82" data-src="img/19b4d5b4fe82f4c581565679e085e4115f831e0bed03b78ea68770117b02c1c1.png">
+<link id="p83" data-src="img/fd43f0438d79e954e46b053779ce21e29b3eeb89cca1e28a2e4aa8e17fa9c94a.png">
+<link id="p84" data-src="img/3dc1e58a0121ada4793ecf40088648e8ec517747a0f159a8c83e67958dc19eb5.png">
+<link id="p85" data-src="img/19e9723d123e984c0d4840a76d22bc454f1ada834bf5af7fad89fbc5822a3151.png">
+<link id="p86" data-src="img/513e98aad436461944f4b2b5804eddf21b32b0cb196a5dce39e8e7cc98d26488.png">
+<link id="p87" data-src="img/a0a6d4582b94711b77502eb6278032ffee4d127674ec0c86f450d543134015d2.png">
+<link id="p88" data-src="img/f452b596dbeac27f3639ddd59e0e9b130c28531325b2f8ec37562fdcb078f82c.png">
+<link id="p89" data-src="img/55008c75bc5158ee3ab8ada5f0a567e121126a9fe4f3b288d87b67dcbc57d4d6.png">
+<link id="p90" data-src="img/34629b1b898b1d72661b0b31e1c66876df390311ebd03fdbe740ece519fe91aa.png">
+<link id="p91" data-src="img/444096953fcd04871447a660be841821da25e9aefb095b95e4d55440d11043c8.png">
+<link id="p92" data-src="img/27e2d3902961f14e4ce8309cc4c44986e6df0253a3e8b8f74127ed4ef9b1bff2.png">
+<link id="p93" data-src="img/f2b047c1164a8143e82e8cafcc6dff80a4bdcc0716604aab4212ff70ed73f2d4.png">
+<link id="p94" data-src="img/32a2297b534893e6404f36b923ffb004b01de1b0cb9686d66a3ac14ba9619c2c.png">
+<link id="p95" data-src="img/cb5663925cb92aee9e93354f10a4f7b70ef0797910a2d25271bba9986c9ff878.png">
+<link id="p96" data-src="img/b3e44297c95cbdd31940f24d03bd0ea38350aaa9c91bb140fb4e27862a880d38.png">
+<link id="p97" data-src="img/b5a286a0070c606b2cf610d20cde43f29b53aa6f0aaa16c2180c46e7a974068b.png">
+<link id="p98" data-src="img/fa4e0f47457bab0cf5408bb279035e4941e1e948257e46cace7420616eb0a162.png">
+<link id="p99" data-src="img/943d66cea737f878715cde92ce15a5c44305173996130095bcf86c2121da1df5.png">
+<link id="p100" data-src="img/329ff807a0b002b1ea6fe6d29ce672041fca68356f50a9ef67e5e69990acf78f.png">
+<link id="p101" data-src="img/109117bd3cd4dca31fb033c3ee3a1812545240dbef4cabe456fb495100455563.png">
+<link id="p102" data-src="img/19165ab0397ed4ec33ef345c06553c1fb92db493d5debfb2969384c5880a4264.png">
+<link id="p103" data-src="img/07a2e0a7ed783f22a8258ffa7faeb91aaff49de852eaf4139eac9840260b76db.png">
+<link id="p104" data-src="img/0a584a0201c8773dba47dc3684a3da0a51b66698edacb6d67d95bcda4c935e6d.png">
+<link id="p105" data-src="img/e6097986e0af59b5d5fa78d1ab30b9ed7ced60a5f2b35f7746218d72443db9be.png">
+<link id="p106" data-src="img/d69488909e28edc7d6220b0fbecd9e36944138a57510666b8f6967c59b4c7a54.png">
+<link id="p107" data-src="img/cce3c4b083d4d26cec145578dc467531c374eb1bf2c58f657c4d81715825a925.png">
+<link id="p108" data-src="img/2738fc0e309a87a676a7a5b3126c6a3f68ca10a8ec69922d4f337dcce5d9c120.png">
+<link id="p109" data-src="img/27f02c73f88525d352078c2aa45135cf6eef2e7dd2edea197cdebde127d5ede4.png">
+<link id="p110" data-src="img/38bca4840de1fabbe44a952950f495c23af52572bd9e727d45ed1d901aa7c16c.png">
+<link id="p111" data-src="img/422557dc9b527cec9524696978c73c5fc4804374d6742a24efd2f5a61c55b385.png">
+<link id="p112" data-src="img/e89c6a38390c9c00cf0b3f69077ec6aa25db061a29f4535430cf3972fd419d58.png">
+<link id="p113" data-src="img/5d1feafa90abbb41a931a763b2196225140cb389ab6873bd547d91b8470be767.png">
+<link id="p114" data-src="img/a8fb38a5f033390f8634e716a5c24a20e2dfba013fca4f4a0ba166ab1e54fbbd.png">
+<link id="p115" data-src="img/1038724b7e8d3c0053937cbd4d4148d4d65067c4fbca1bc65175f1fd635ef4dd.png">
+<link id="p116" data-src="img/fa56256b35ea3f26dccf4a513c0b901c45631783a1282e73c0826f4253164aaa.png">
+<link id="p117" data-src="img/10fdd90fd61bcfc72de991b71958cc89e51e36e6b78933908da67e428b3930dd.png">
+<link id="p118" data-src="img/c78f720bc6115f14815bbe088312dc90936caea49091399e127c7781e1dd62c9.png">
+<link id="p119" data-src="img/ebcf3584c47bd392b4d8938855d41d9a7588991f45ac7cfb44cb7634a5abff37.png">
+<link id="p120" data-src="img/7aebe486f675b435e48511267798d7de016c2596bb0eaac449a5d4601872464b.png">
+<link id="p121" data-src="img/856f2b407f3f4ad2876dcb0b7f520771244e78530d1528b3751706356784903f.png">
+<link id="p122" data-src="img/0c3379225659a589876f1c6eea369b7ccf842b2192237c9ad38fa66e0fed1128.png">
+<link id="p123" data-src="img/48f5b73b2025b0a14f1fe00edcbb3c9d1604838bbc89d69f4adae7dd517d11b5.png">
+<link id="p124" data-src="img/e06e5a0213d3d658740efbf7b82ea41cb8763b1d92cf3302fa3b9c5c29de710b.png">
+<link id="p125" data-src="img/1a90061af4907af4b4f55b3514f1eeb29c9cc17bf4b109662b4b608e3017391b.png">
+<link id="p126" data-src="img/ab1b8f8effb016856d44e7cc755339257784c8741c2e4c82f6f1f390d1e7ff6e.png">
+<link id="p127" data-src="img/c790c1dd9ec329fae05452ca95fd3405be7ba4377a0eca8c13665922482733ad.png">
+<link id="p128" data-src="img/15d8421d1e2cc81fe37409a8275fd5cc9439c970d193e4c46956744f0da23625.png">
+<link id="p129" data-src="img/6afea22e204540e472658ad84ef40edd049c7cfd8fc9edae2d06df4aaf438c50.png">
+<link id="p130" data-src="img/1ace448d909f4a60dd43508bcb23ad451310cf51382b17d21a2cea76edc36f57.png">
+<link id="p131" data-src="img/08415d06fa31d8ff2a54c13a1da59106560650206f876ce593a25a32f4c2002d.png">
+<link id="p132" data-src="img/a7ebbe9131ff6b42b03d9c85d6710e966d23d270b633d74758982e3a7218af42.png">
+<link id="p133" data-src="img/a9cbb6ba80c2272d964805e1692ad887aaf422a47549eaa13c5c829ff8c12674.png">
+<link id="p134" data-src="img/fa64a43632f5e30a25c00a789f973cbad13d6ef3d7b6743f8a1113ab21cc455b.png">
+<link id="p135" data-src="img/1180f473a390611d3016ccc834c0048410d0125fd27d0da2927bb5b112793766.png">
+<link id="p136" data-src="img/a91f9733d79451160791fc530eaf662a6fba718955af000ad9fecde74378ed41.png">
+<link id="p137" data-src="img/8088d59b789b3dd8e009ee3b36a9efb065bfe1dee71817f8ebe8cd29b38b0a20.png">
+<link id="p138" data-src="img/6131dabda3da2d355c8ffcf233fcfd200f709541245925cba39649c02d705bfa.png">
+<link id="p139" data-src="img/209921e78b4abed793eb641cddb685173d0bd2ad15d557c5ebd4d89b2a048c3e.png">
+<link id="p140" data-src="img/ccf95d1778690b8ed48bbf96dd6a7109c8485fcd1dd5a0bb84c57e1ce5b2d05e.png">
+<link id="p141" data-src="img/098911d447aa5ec262e0c2cff66a537b9087d8cb20029e1d91c7c6688408b44d.png">
+<link id="p142" data-src="img/54d6770c5e83a251fed8130634ab5127123dc86fc4b49a1b71892d21db60f16d.png">
+<link id="p143" data-src="img/918d7e21381722273de1b052be719768cc8ec381f46f6579b1a92f2e77eb0c22.png">
+<link id="p144" data-src="img/65f677453d5502e9cc6ba912ad0a2b920f0874157befa6898f37c10c674e125a.png">
+<link id="p145" data-src="img/fa7029fc430a33e74042694eb56d5d8b5f1ee360504cdcc5f096fec17c4d8303.png">
+<link id="p146" data-src="img/86e7b0d38ee863f865ff52c5aa49af2a3a7da1fa493005c5277f6c0d7da0667e.png">
+<link id="p147" data-src="img/c0d669f8b44e44eeab7720dab0cb99142f3b41e6381e53bc19c3d7423fa3d359.png">
+<link id="p148" data-src="img/97b6d8c4e2e37aec61a03d75130d8c805663853f0c912a1ecc793459e8ad7aed.png">
+<link id="p149" data-src="img/6c46645fcd205986042a447ddead7e277bfbd902635f0ce58ee55a0c51d20d7f.png">
+<link id="p150" data-src="img/97b6d8c4e2e37aec61a03d75130d8c805663853f0c912a1ecc793459e8ad7aed.png">
+<link id="p151" data-src="img/b805cf549bec180b6c250923aad06279c8bc9ee766275e8ef98adb7be20698b5.png">
+<link id="p152" data-src="img/97b6d8c4e2e37aec61a03d75130d8c805663853f0c912a1ecc793459e8ad7aed.png">
+<link id="p153" data-src="img/77376962c9706039d5b48eeeb6b403d01fe8604d27263718a66e545c4de98119.png">
+<link id="p154" data-src="img/c6abb1cd816db14602d851f4d60d48ba105e69eb0dfe9021b85c4c04d62ddc42.png">
+<link id="p155" data-src="img/9fc97b5cfe9407d740e1f84c3ebfbfdb7f292f5b05bebdb5f4909fb0a9efc220.png">
+<link id="p156" data-src="img/8be4e224b40647aba4ecc7778785466916ccfa1b0f81234a3af47295ebbc186a.png">
+<link id="p157" data-src="img/c43fcb978b5d7165a32c78ec62e5f64793d1fcc24eb11c71bbd3e31910cd4ae2.png">
+<link id="p158" data-src="img/7f7c7c2d1071244bcaec45c04a8ae7287cfcb2e94f744b9dc573feb42c750090.png">
+<link id="p159" data-src="img/f702fbe5502fb486f413de81e295aa21074e4860c23002a81745d903038d2dab.png">
+<link id="p160" data-src="img/cf30eaaed3363ed03ec0147fcbebdafeba53ac859726b76f83fe21e6ad4c16aa.png">
+<link id="p161" data-src="img/27c97cdec7f3e7e38b5412aedb786cd5ebc9f17d27a78bc32d51d85e1017d1b5.png">
+<link id="p162" data-src="img/2657a982d54311e7c4bdab057d9e0edbd7bed5bc9b5359762d3036c7e4f16f00.png">
+<link id="p163" data-src="img/c98915f910a5c93c12842fc4760605104f573848a701fdb0712e671fffda6a07.png">
+<link id="p164" data-src="img/9bb2aa99f22eb2a4586d01bd26b5894529bf36173e7568548d31f3d231accf2b.png">
+<link id="p165" data-src="img/02972920a13af8586af5bbdf29a8f6183cceddb36facd1929e09fc212535a208.png">
+<link id="p166" data-src="img/8794dddce5c7444e3f5be2e70b831636dab220c0e04ab427858534ca22851b22.png">
+<link id="p167" data-src="img/b9b7300fbeab433932d1e9533793124560a202a506204ad83d20c6176a81f50e.png">
+<link id="p168" data-src="img/30255e4452fa8ec6da76a501f27f844d66cca50b799fcb637234214cdb4bec7c.png">
+<link id="p169" data-src="img/a6e8e7c9da88648b1c6dc016d5ad213075a0d738dda23248c72311c56b26e632.png">
+<link id="p170" data-src="img/bb7e4cd14f26c78459691594059a0f2f38051703551252f8356f024f913a0454.png">
+<link id="p171" data-src="img/1ee240593d818ef9c73eec01d819271b2b315abf16dbd5f10d38fff6fd0cff6f.png">
+<link id="p172" data-src="img/88b38c0667c822897e59d741ee68a78aba859d7b245d4a57d8b479ea200939ea.png">
+<link id="p173" data-src="img/31b072ab558345d52c44e7fcb36624a7bbde77e88b8856307bb5af40fffac822.png">
+<link id="p174" data-src="img/407535a3356e1c6aa637eb5a5a3349e95440304350d23445bb1f5d51e512c77e.png">
+<link id="p175" data-src="img/3e7f7c4e1913afb5fb5b2d3487e58276973cb92918f28cb8f6a223001029c2a3.png">
+<link id="p176" data-src="img/32ca89c44d619a1de28a5f2970c82a6f4be882fd2f77f12e2d20dc7de6c8ada1.png">
+<link id="p177" data-src="img/03037f8d117601748ea12f0169ae276618566fdd1d6fd59da70b9b520afc68ee.png">
+<link id="p178" data-src="img/8828756f96c042c11e874857e443b2102185c892902ff2b70c0a441797d48909.png">
+<link id="p179" data-src="img/835a9869fdf0242496d0f4ea48e3b839b12fbf2ad0db66eb7f20c21b858b38ea.png">
+<link id="p180" data-src="img/6fb0a96c9422e8ed3f367e4ae528f3d6c3bd83e33b654e03204b22e1ec4614ef.png">
+<link id="p181" data-src="img/324c6411b01cc478bd59c1868f0df67594b3532a90e88cd4d880fb5bf6ff4ccd.png">
+<link id="p182" data-src="img/c06c2190947831535da54d76b4772b257f6938405617059f93ce1f1aa6823ccf.png">
+<link id="p183" data-src="img/76e9b8d0040d4d47412ea3fa0606614ee11f582e88701c2155caed022f07228e.png">
+<script>
+'use strict';
+const {stats,all,hero}={"stats":{"units":69,"names":67,"images":178,"archive":17,"missing":11,"skinMissing":8,"types":{"start":109,"scene":53,"guest":2,"mini":13,"ref":1}},"all":[{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p81","size":[1024,1024],"focus":[511,361,360]},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-B","kind":"scene","label":"祈り・目を閉じる","skin":"","img":"p127","size":[816,816],"focus":[408,408,600],"frame":22},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-C","kind":"scene","label":"祈り・目を開く","skin":"","img":"p128","size":[816,816],"focus":[408,408,600],"frame":44},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-D","kind":"scene","label":"終盤・最後の一撃","skin":"","img":"p129","size":[816,816],"focus":[408,408,600],"frame":15},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-S029","kind":"start","skin":"ホワイトリリィ","label":"ホワイトリリィ","archive":false,"missing":false,"img":"p82","size":[1024,1024],"focus":[518,354,360]},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-S030","kind":"start","skin":"カーネーション","label":"カーネーション","archive":false,"missing":false,"img":"p83","size":[1024,1024],"focus":[519,355,360]},{"id":146,"name":"ローズ","title":"天真なる薔薇の剣聖","skill":"ロイヤルローズガーデン","element":"地","code":"146-S031","kind":"start","skin":"マリーゴールド","label":"マリーゴールド","archive":false,"missing":false,"img":"p84","size":[1024,1024],"focus":[519,355,360]},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p86","size":[1024,1024],"focus":[504,358,360]},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-B","kind":"scene","label":"剣を構える","skin":"","img":"p124","size":[816,816],"focus":[408,408,600],"frame":92},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-C","kind":"scene","label":"目を伏せる","skin":"","img":"p125","size":[816,816],"focus":[408,408,600],"frame":95},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-D","kind":"scene","label":"斬撃の瞬間","skin":"","img":"p126","size":[816,816],"focus":[408,408,600],"frame":104},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-S036","kind":"start","skin":"陽狐のパレオ","label":"陽狐のパレオ","archive":false,"missing":false,"img":"p87","size":[1024,1024],"focus":[507,358,360]},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-S037","kind":"start","skin":"蒼焔のパレオ","label":"蒼焔のパレオ","archive":true,"missing":true,"img":"p88","size":[1024,1024],"focus":[506,357,360]},{"id":159,"name":"フェンテ","title":"戦場に舞う妖美なる炎狐","skill":"ソル・インカネーション","element":"火","code":"159-S038","kind":"start","skin":"紫焔のパレオ","label":"紫焔のパレオ","archive":false,"missing":false,"img":"p89","size":[1024,1024],"focus":[507,358,360]},{"id":145,"name":"オリヴィア","title":"高尚なる水都の主公","skill":"オブソリュートモナーク","element":"水","code":"145-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p80","size":[1024,1024],"focus":[512,356,360]},{"id":145,"name":"オリヴィア","title":"高尚なる水都の主公","skill":"オブソリュートモナーク","element":"水","code":"145-B","kind":"scene","label":"扇で口元を隠す","skin":"","img":"p141","size":[816,816],"focus":[408,408,600],"frame":9},{"id":145,"name":"オリヴィア","title":"高尚なる水都の主公","skill":"オブソリュートモナーク","element":"水","code":"145-C","kind":"scene","label":"扇を下ろして微笑む","skin":"","img":"p142","size":[816,816],"focus":[408,408,600],"frame":16},{"id":145,"name":"オリヴィア","title":"高尚なる水都の主公","skill":"オブソリュートモナーク","element":"水","code":"145-D","kind":"scene","label":"振り向いて叫ぶ","skin":"","img":"p143","size":[816,816],"focus":[408,408,600],"frame":14},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p90","size":[1024,1024],"focus":[516,351,349]},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-B","kind":"scene","label":"きょとんとした顔","skin":"","img":"p130","size":[816,816],"focus":[408,408,600],"frame":0},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-C","kind":"scene","label":"目を細める","skin":"","img":"p131","size":[816,816],"focus":[408,408,600],"frame":12},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-D","kind":"scene","label":"笑い始める","skin":"","img":"p132","size":[816,816],"focus":[408,408,600],"frame":13},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-E","kind":"scene","label":"目を閉じた笑顔","skin":"","img":"p133","size":[816,816],"focus":[408,408,600],"frame":15},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-F","kind":"scene","label":"目を開きかけた笑顔","skin":"","img":"p134","size":[816,816],"focus":[408,408,600],"frame":16},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-G","kind":"scene","label":"満面の笑み","skin":"","img":"p135","size":[816,816],"focus":[408,408,600],"frame":27},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-H","kind":"scene","label":"笑顔からまばたき","skin":"","img":"p136","size":[816,816],"focus":[408,408,600],"frame":63},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-I","kind":"scene","label":"まばたきの後","skin":"","img":"p137","size":[816,816],"focus":[408,408,600],"frame":65},{"id":164,"name":"ノア","title":"愛の世界を抱く騎士","skill":"ワールドオブノア","element":"火","code":"164-J","kind":"scene","label":"大きく口を開ける","skin":"","img":"p138","size":[816,816],"focus":[408,408,600],"frame":18},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p52","size":[1024,1024],"focus":[506,358,360]},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-B","kind":"scene","label":"目を閉じて集中","skin":"","img":"p112","size":[816,816],"focus":[408,408,600],"frame":4},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-C","kind":"scene","label":"金色の瞳を開く","skin":"","img":"p113","size":[816,816],"focus":[408,408,600],"frame":28},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-S026","kind":"start","skin":"雷龍ノ白無垢","label":"雷龍ノ白無垢","archive":false,"missing":false,"img":"p53","size":[1024,1024],"focus":[513,358,353]},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-S027","kind":"start","skin":"紅龍ノ色打掛","label":"紅龍ノ色打掛","archive":false,"missing":false,"img":"p54","size":[1024,1024],"focus":[513,358,357]},{"id":104,"name":"カグラ","title":"天衣の雷弓","skill":"白竜迅雷","element":"光","code":"104-S028","kind":"start","skin":"黒龍ノ色打掛","label":"黒龍ノ色打掛","archive":false,"missing":false,"img":"p55","size":[1024,1024],"focus":[513,358,357]},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p93","size":[1024,1024],"focus":[511,356,360]},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-B","kind":"scene","label":"杯を手に微笑む","skin":"","img":"p116","size":[816,816],"focus":[408,408,600],"frame":19},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-C","kind":"scene","label":"杯を掲げて笑う","skin":"","img":"p117","size":[816,816],"focus":[408,408,600],"frame":76},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-D","kind":"scene","label":"衣装版・微笑み","skin":"秘呪術の解放者","img":"p118","size":[816,816],"focus":[408,408,600],"frame":19},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-E","kind":"scene","label":"衣装版・杯を掲げる","skin":"秘呪術の解放者","img":"p119","size":[816,816],"focus":[408,408,600],"frame":76},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-S020","kind":"start","skin":"秘呪術の解放者","label":"秘呪術の解放者","archive":false,"missing":false,"img":"p94","size":[1024,1024],"focus":[510,352,375]},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-S021","kind":"start","skin":"ミリア（サマー）","label":"ミリア（サマー）","archive":false,"missing":false,"img":"p95","size":[1024,1024],"focus":[511,356,360]},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-S022","kind":"start","skin":"ミリア（デビル）","label":"ミリア（デビル）","archive":false,"missing":false,"img":"p96","size":[1024,1024],"focus":[511,356,360]},{"id":190,"name":"ミリア","title":"蒼き浄化の紡ぎ手","skill":"カ―スグレイル","element":"水","code":"190-S023","kind":"start","skin":"ミリア（ミント）","label":"ミリア（ミント）","archive":false,"missing":false,"img":"p97","size":[1024,1024],"focus":[511,356,360]},{"id":156,"name":"ルパ","title":"無垢なる聖域の守護獣","skill":"ムーンプレアー","element":"地","code":"156-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p85","size":[1024,1024],"focus":[504,353,355]},{"id":156,"name":"ルパ","title":"無垢なる聖域の守護獣","skill":"ムーンプレアー","element":"地","code":"156-B","kind":"scene","label":"目を閉じて叫ぶ","skin":"","img":"p139","size":[816,816],"focus":[408,408,600],"frame":6},{"id":156,"name":"ルパ","title":"無垢なる聖域の守護獣","skill":"ムーンプレアー","element":"地","code":"156-C","kind":"scene","label":"前脚を伸ばす","skin":"","img":"p140","size":[816,816],"focus":[408,408,600],"frame":13},{"id":71,"name":"アレク","title":"勇猛な血の怯者","skill":"メテオライトキスショット","element":"火","code":"71-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p0","size":[1024,1024],"focus":[509,366,353]},{"id":72,"name":"シエロ","title":"白翼の麗剣","skill":"ノーザンクロス","element":"水","code":"72-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p1","size":[1024,1024],"focus":[508,361,355]},{"id":73,"name":"ロイエル","title":"復讐と断罪の剣豪","skill":"グラスホッパーゲイル","element":"地","code":"73-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p2","size":[1024,1024],"focus":[512,356,355]},{"id":74,"name":"リリア=ラキラ","title":"太陽の姫君","skill":"フレアオブプリンセス","element":"光","code":"74-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p3","size":[1024,1024],"focus":[509,353,355]},{"id":74,"name":"リリア=ラキラ","title":"太陽の姫君","skill":"フレアオブプリンセス","element":"光","code":"74-B","kind":"scene","label":"剣を伸ばして突撃","skin":"","img":"p109","size":[816,816],"focus":[408,408,600],"frame":84},{"id":74,"name":"リリア=ラキラ","title":"太陽の姫君","skill":"フレアオブプリンセス","element":"光","code":"74-C","kind":"mini","label":"王座での微笑み","skin":"","img":"p144","mask":"p145","half":false,"size":[512,512],"crop":[11,243,103,110],"focus":[62.5,298,165],"guest":""},{"id":75,"name":"リシェル","title":"お宝トレジャーズ","skill":"がんばれ！影の妖精さん！","element":"闇","code":"75-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p4","size":[1024,1024],"focus":[504,342,366]},{"id":75,"name":"リシェル","title":"お宝トレジャーズ","skill":"がんばれ！影の妖精さん！","element":"闇","code":"75-S039","kind":"start","skin":"古の秘宝トレジャーズ","label":"古の秘宝トレジャーズ","archive":false,"missing":false,"img":"p5","size":[1024,1024],"focus":[511,357,360]},{"id":76,"name":"リーズレット","title":"恋獄の暗殺者","skill":"ハイドアンドシーク","element":"火","code":"76-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p6","size":[1024,1024],"focus":[507,357,371]},{"id":76,"name":"リーズレット","title":"恋獄の暗殺者","skill":"ハイドアンドシーク","element":"火","code":"76-B","kind":"scene","label":"幕の隙間からのぞく笑み","skin":"","img":"p146","mask":null,"half":false,"size":[512,512],"crop":[0,10,512,236],"focus":[256,128,512],"guest":""},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p7","size":[1024,1024],"focus":[515,352,360]},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-B","kind":"scene","label":"突進するレスター","skin":"","img":"p147","mask":"p148","half":false,"size":[512,512],"crop":[46,2,155,142],"focus":[123.5,73,213],"guest":""},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-C","kind":"scene","label":"レスター（デビル）","skin":"レスター（デビル）","img":"p149","mask":"p150","half":false,"size":[512,512],"crop":[46,2,155,142],"focus":[123.5,73,213],"guest":""},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-D","kind":"scene","label":"レスター（パール）","skin":"レスター（パール）","img":"p151","mask":"p152","half":false,"size":[512,512],"crop":[46,2,155,142],"focus":[123.5,73,213],"guest":""},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-S008","kind":"start","skin":"レスター（ノワール）","label":"レスター（ノワール）","archive":false,"missing":true,"img":"p8","size":[1024,1024],"focus":[515,352,360]},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-S009","kind":"start","skin":"レスター（デビル）","label":"レスター（デビル）","archive":false,"missing":false,"img":"p9","size":[1024,1024],"focus":[515,352,360]},{"id":77,"name":"レスター","title":"蒼き双刃の執事","skill":"バトラーオブザウィース","element":"水","code":"77-S010","kind":"start","skin":"レスター（パール）","label":"レスター（パール）","archive":false,"missing":false,"img":"p10","size":[1024,1024],"focus":[515,352,360]},{"id":78,"name":"ルリア","title":"魔蝶の声を聴きし者","skill":"ジェミニドライブ","element":"地","code":"78-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p11","size":[1024,1024],"focus":[521,356,353]},{"id":78,"name":"ルリア","title":"魔蝶の声を聴きし者","skill":"ジェミニドライブ","element":"地","code":"78-B","kind":"scene","label":"突撃する横顔","skin":"","img":"p153","mask":"p154","half":false,"size":[512,512],"crop":[3,0,505,290],"focus":[131,166,274],"guest":""},{"id":78,"name":"ルリア","title":"魔蝶の声を聴きし者","skill":"ジェミニドライブ","element":"地","code":"78-C","kind":"guest","label":"アリルの奥義に登場するルリア","skin":"","img":"p155","mask":"p156","half":false,"size":[512,512],"crop":[0,0,512,382],"focus":[160,181,296],"guest":"ジェミニストーム"},{"id":79,"name":"ジゼル","title":"閃光の発明家","skill":"世紀の大発明！のために…","element":"光","code":"79-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p12","size":[1024,1024],"focus":[511,361,355]},{"id":80,"name":"クロウ","title":"深淵の炎を纏う者","skill":"スピリットダークロウ","element":"闇","code":"80-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p13","size":[1024,1024],"focus":[509,361,360]},{"id":81,"name":"ジョセフィーヌ","title":"愛叫ぶ轟音の歌姫","skill":"ラウドラヴィソウル","element":"火","code":"81-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p14","size":[1024,1024],"focus":[509,358,355]},{"id":81,"name":"ジョセフィーヌ","title":"愛叫ぶ轟音の歌姫","skill":"ラウドラヴィソウル","element":"火","code":"81-B","kind":"scene","label":"マイクを握って熱唱","skin":"","img":"p110","size":[816,816],"focus":[408,408,600],"frame":10},{"id":82,"name":"レイナ","title":"海を駆る蒼き絆","skill":"爆裂炸裂ダイナミックボンバー","element":"水","code":"82-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p15","size":[1024,1024],"focus":[506,358,360]},{"id":82,"name":"レイナ","title":"海を駆る蒼き絆","skill":"爆裂炸裂ダイナミックボンバー","element":"水","code":"82-B","kind":"scene","label":"空を飛ぶ横顔","skin":"","img":"p111","size":[816,816],"focus":[408,408,600],"frame":20},{"id":82,"name":"レイナ","title":"海を駆る蒼き絆","skill":"爆裂炸裂ダイナミックボンバー","element":"水","code":"82-S011","kind":"start","skin":"レイナ（ピーチ）","label":"レイナ（ピーチ）","archive":false,"missing":false,"img":"p16","size":[1024,1024],"focus":[507,358,360]},{"id":82,"name":"レイナ","title":"海を駆る蒼き絆","skill":"爆裂炸裂ダイナミックボンバー","element":"水","code":"82-S012","kind":"start","skin":"レイナ（デビル）","label":"レイナ（デビル）","archive":false,"missing":false,"img":"p17","size":[1024,1024],"focus":[507,358,360]},{"id":82,"name":"レイナ","title":"海を駆る蒼き絆","skill":"爆裂炸裂ダイナミックボンバー","element":"水","code":"82-S013","kind":"start","skin":"レイナ（シャイン）","label":"レイナ（シャイン）","archive":true,"missing":true,"img":"p18","size":[1024,1024],"focus":[507,358,360]},{"id":83,"name":"ジン","title":"小さき武魂の烈槌","skill":"武神覚醒！","element":"地","code":"83-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p19","size":[1024,1024],"focus":[513,360,355]},{"id":83,"name":"ジン","title":"小さき武魂の烈槌","skill":"武神覚醒！","element":"地","code":"83-B","kind":"mini","label":"まっすぐ見つめる","skin":"","img":"p157","mask":"p158","half":false,"size":[512,512],"crop":[319,179,61,62],"focus":[349.5,210,93],"guest":""},{"id":83,"name":"ジン","title":"小さき武魂の烈槌","skill":"武神覚醒！","element":"地","code":"83-C","kind":"mini","label":"目をつぶって叫ぶ","skin":"","img":"p157","mask":"p158","half":false,"size":[512,512],"crop":[325,4,61,63],"focus":[355.5,35.5,94.5],"guest":""},{"id":83,"name":"ジン","title":"小さき武魂の烈槌","skill":"武神覚醒！","element":"地","code":"83-D","kind":"mini","label":"赤い光を帯びる","skin":"","img":"p157","mask":"p158","half":false,"size":[512,512],"crop":[381,39,59,63],"focus":[410.5,70.5,94.5],"guest":""},{"id":83,"name":"ジン","title":"小さき武魂の烈槌","skill":"武神覚醒！","element":"地","code":"83-E","kind":"mini","label":"大きく口を開く","skin":"","img":"p157","mask":"p158","half":false,"size":[512,512],"crop":[382,380,64,64],"focus":[414,412,96],"guest":""},{"id":84,"name":"ガレオス","title":"白き鬣の百獣王","skill":"獅子王轟衝破","element":"光","code":"84-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p20","size":[1024,1024],"focus":[509,356,360]},{"id":85,"name":"ジェーン","title":"漆黒纏う幽船の長","skill":"キャノンバレッジ","element":"闇","code":"85-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p21","size":[1024,1024],"focus":[502,355,353]},{"id":86,"name":"グラフィード","title":"信念と真紅の剛剣","skill":"イグニートドライヴ","element":"火","code":"86-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p22","size":[1024,1024],"focus":[508,358,357]},{"id":87,"name":"ヴァーンフリート","title":"絶凍の王","skill":"銀世界に舞い降りた女神","element":"水","code":"87-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p23","size":[1024,1024],"focus":[508,359,357]},{"id":88,"name":"シャンティ","title":"義侠の令嬢","skill":"レディカタストロフィ","element":"地","code":"88-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p24","size":[1024,1024],"focus":[505,343,360]},{"id":88,"name":"シャンティ","title":"義侠の令嬢","skill":"レディカタストロフィ","element":"地","code":"88-S024","kind":"start","skin":"月下の勝負服","label":"月下の勝負服","archive":false,"missing":false,"img":"p25","size":[1024,1024],"focus":[504,361,357]},{"id":89,"name":"フィーリア","title":"煌光の聖騎士","skill":"グロリアスジハード","element":"光","code":"89-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p26","size":[1024,1024],"focus":[510,366,353]},{"id":90,"name":"エレノア","title":"血を欲す魔剣少女","skill":"サクリファイスダークロード","element":"闇","code":"90-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p27","size":[1024,1024],"focus":[514,358,355]},{"id":91,"name":"ガルスターク","title":"炎帝の魔神","skill":"デモンズフレア","element":"火","code":"91-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p28","size":[1024,1024],"focus":[512,356,357]},{"id":92,"name":"シルティア","title":"無垢なる氷壁","skill":"ワールド　オブ　イノセント","element":"水","code":"92-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p29","size":[1024,1024],"focus":[513,360,355]},{"id":92,"name":"シルティア","title":"無垢なる氷壁","skill":"ワールド　オブ　イノセント","element":"水","code":"92-S040","kind":"start","skin":"純氷のビキニ","label":"純氷のビキニ","archive":false,"missing":false,"img":"p30","size":[1024,1024],"focus":[512,357,360]},{"id":93,"name":"クラッズ","title":"冒険望む精霊の風","skill":"スーパーソニックコースター","element":"地","code":"93-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p31","size":[1024,1024],"focus":[510,358,353]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p32","size":[1024,1024],"focus":[512,358,353]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-S003","kind":"start","skin":"DRⅡSACRED","label":"DRⅡSACRED","archive":true,"missing":true,"img":"p33","size":[1024,1024],"focus":[505,355,351]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-S004","kind":"start","skin":"DRⅡKYANOS","label":"DRⅡKYANOS","archive":true,"missing":true,"img":"p34","size":[1024,1024],"focus":[505,356,353]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-S005","kind":"start","skin":"DRⅡSCARLET","label":"DRⅡSCARLET","archive":true,"missing":true,"img":"p35","size":[1024,1024],"focus":[504,355,355]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-S006","kind":"start","skin":"DRⅡNIVEUS","label":"DRⅡNIVEUS","archive":true,"missing":true,"img":"p36","size":[1024,1024],"focus":[505,355,355]},{"id":94,"name":"デアラスール","title":"光機の鎧","skill":"ユーディキウムフランマ","element":"光","code":"94-S007","kind":"start","skin":"DRⅡNOIR","label":"DRⅡNOIR","archive":true,"missing":true,"img":"p37","size":[1024,1024],"focus":[504,355,355]},{"id":95,"name":"ダリア","title":"深淵に埋没せし記憶","skill":"オールインザダークネス","element":"闇","code":"95-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p38","size":[1024,1024],"focus":[505,369,355]},{"id":95,"name":"ダリア","title":"深淵に埋没せし記憶","skill":"オールインザダークネス","element":"闇","code":"95-B","kind":"scene","label":"盾を構えてにらむ","skin":"","img":"p159","mask":null,"half":false,"size":[512,512],"crop":[0,3,512,249],"focus":[256,127.5,512],"guest":""},{"id":95,"name":"ダリア","title":"深淵に埋没せし記憶","skill":"オールインザダークネス","element":"闇","code":"95-C","kind":"scene","label":"呻吟せし二つの夜","skin":"呻吟せし二つの夜","img":"p160","mask":null,"half":false,"size":[512,512],"crop":[0,3,512,249],"focus":[256,127.5,512],"guest":""},{"id":95,"name":"ダリア","title":"深淵に埋没せし記憶","skill":"オールインザダークネス","element":"闇","code":"95-S025","kind":"start","skin":"呻吟せし二つの夜","label":"呻吟せし二つの夜","archive":false,"missing":false,"img":"p39","size":[1024,1024],"focus":[513,347,360]},{"id":96,"name":"リリヴィス","title":"紅蓮の艶貌","skill":"クリムゾンブロウキス","element":"火","code":"96-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p40","size":[1024,1024],"focus":[510,357,355],"twins":true},{"id":97,"name":"ガルディス","title":"孤高の白牙","skill":"白虎絶爪撃","element":"水","code":"97-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p41","size":[1024,1024],"focus":[506,357,353]},{"id":98,"name":"アリル","title":"魔蝶と共に舞いし者","skill":"ジェミニストーム","element":"地","code":"98-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p42","size":[1024,1024],"focus":[511,361,360]},{"id":98,"name":"アリル","title":"魔蝶と共に舞いし者","skill":"ジェミニストーム","element":"地","code":"98-B","kind":"guest","label":"ルリアの奥義に登場するアリル","skin":"","img":"p161","mask":"p162","half":false,"size":[512,512],"crop":[0,1,510,372],"focus":[342,265,303],"guest":"ジェミニドライブ"},{"id":98,"name":"アリル","title":"魔蝶と共に舞いし者","skill":"ジェミニストーム","element":"地","code":"98-C","kind":"scene","label":"翼を広げた横顔","skin":"","img":"p163","mask":"p164","half":false,"size":[512,512],"crop":[0,0,512,382],"focus":[360,155,288],"guest":""},{"id":99,"name":"エリオット","title":"信念と雷光の鋭槍","skill":"リベンジオブグングニル","element":"光","code":"99-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p43","size":[1024,1024],"focus":[508,360,367]},{"id":100,"name":"ヴィーネル","title":"粗暴なる守護者","skill":"レッドピース","element":"闇","code":"100-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p44","size":[1024,1024],"focus":[513,358,353]},{"id":100,"name":"ヴィーネル","title":"粗暴なる守護者","skill":"レッドピース","element":"闇","code":"100-B","kind":"scene","label":"怒りで目を閉じる","skin":"","img":"p165","mask":"p166","half":false,"size":[512,512],"crop":[0,168,512,150],"focus":[256,243,512],"guest":""},{"id":101,"name":"ランビー","title":"お宝トレジャーズ","skill":"パウパウビッグワン","element":"火","code":"101-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p45","size":[1024,1024],"focus":[508,362,360]},{"id":101,"name":"ランビー","title":"お宝トレジャーズ","skill":"パウパウビッグワン","element":"火","code":"101-S001","kind":"start","skin":"古の秘宝トレジャーズ","label":"古の秘宝トレジャーズ","archive":false,"missing":false,"img":"p46","size":[1024,1024],"focus":[504,370,353]},{"id":102,"name":"リオーネ","title":"星射必中の麗弓","skill":"ダイアモンドディザスター","element":"水","code":"102-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p47","size":[1024,1024],"focus":[506,358,353],"twins":true},{"id":102,"name":"リオーネ","title":"星射必中の麗弓","skill":"ダイアモンドディザスター","element":"水","code":"102-S014","kind":"start","skin":"リオーネ（パール）","label":"リオーネ（パール）","archive":true,"missing":false,"img":"p48","size":[1024,1024],"focus":[506,358,353],"twins":true},{"id":102,"name":"リオーネ","title":"星射必中の麗弓","skill":"ダイアモンドディザスター","element":"水","code":"102-S015","kind":"start","skin":"リオーネ（デビル）","label":"リオーネ（デビル）","archive":true,"missing":false,"img":"p49","size":[1024,1024],"focus":[506,358,353],"twins":true},{"id":102,"name":"リオーネ","title":"星射必中の麗弓","skill":"ダイアモンドディザスター","element":"水","code":"102-S016","kind":"start","skin":"リオーネ（アッサム）","label":"リオーネ（アッサム）","archive":false,"missing":false,"img":"p50","size":[1024,1024],"focus":[506,358,353],"twins":true},{"id":103,"name":"エルネ","title":"射抜き獲る眼光","skill":"可愛い女の子を見つけたニャ！","element":"地","code":"103-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p51","size":[1024,1024],"focus":[505,387,358]},{"id":105,"name":"ディヴァイルベルト","title":"悠久の吸血王","skill":"クリムゾンスクイーズ","element":"闇","code":"105-A","kind":"start","skin":"","label":"通常","archive":true,"missing":true,"img":"p56","size":[1024,1024],"focus":[513,357,355]},{"id":106,"name":"ミルヴァ","title":"灼嵐に舞う金眼の大鷲","skill":"アデントレゾリューション","element":"火","code":"106-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p57","size":[1024,1024],"focus":[504,362,360]},{"id":106,"name":"ミルヴァ","title":"灼嵐に舞う金眼の大鷲","skill":"アデントレゾリューション","element":"火","code":"106-B","kind":"scene","label":"目元・上段","skin":"","img":"p167","mask":null,"half":false,"size":[512,512],"crop":[0,5,512,247],"focus":[256,128.5,512],"guest":""},{"id":106,"name":"ミルヴァ","title":"灼嵐に舞う金眼の大鷲","skill":"アデントレゾリューション","element":"火","code":"106-C","kind":"scene","label":"目元・下段","skin":"","img":"p167","mask":null,"half":false,"size":[512,512],"crop":[0,261,512,247],"focus":[256,384.5,512],"guest":""},{"id":106,"name":"ミルヴァ","title":"灼嵐に舞う金眼の大鷲","skill":"アデントレゾリューション","element":"火","code":"106-D","kind":"scene","label":"モノクロのまなざし","skin":"","img":"p168","mask":null,"half":false,"size":[512,512],"crop":[0,191,512,116],"focus":[256,249,512],"guest":""},{"id":107,"name":"ヴァレアナ","title":"絶凍の麗姫","skill":"ノブレス・オブリージュ","element":"水","code":"107-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p58","size":[1024,1024],"focus":[508,369,360]},{"id":108,"name":"エルミア","title":"大樹より流るる風","skill":"フォルガトンメテオーラ","element":"地","code":"108-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p59","size":[1024,1024],"focus":[502,363,360]},{"id":109,"name":"ヒューズ・ガリギア","title":"理を廻す歯車","skill":"クロノレイブラスター","element":"光","code":"109-A","kind":"start","skin":"","label":"通常","archive":true,"missing":true,"img":"p60","size":[1024,1024],"focus":[510,362,353]},{"id":110,"name":"メアリ","title":"夜を舞う死と影の闇","skill":"ソウルテイクノヴァ","element":"闇","code":"110-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p61","size":[1024,1024],"focus":[513,356,360]},{"id":111,"name":"ルピー","title":"恒星と咲く焔の瞳","skill":"グランメテオ","element":"火","code":"111-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p62","size":[1024,1024],"focus":[505,364,357]},{"id":112,"name":"プリシィ","title":"夜霧彷徨う","skill":"フロストサイズジャッジメント","element":"水","code":"112-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p63","size":[1024,1024],"focus":[513,368,342]},{"id":112,"name":"プリシィ","title":"夜霧彷徨う","skill":"フロストサイズジャッジメント","element":"水","code":"112-B","kind":"ref","label":"目を閉じた微笑み","skin":"","img":"p169","mask":null,"half":false,"size":[512,512],"crop":[3,90,44,45],"focus":[25,112.5,67.5],"guest":""},{"id":112,"name":"プリシィ","title":"夜霧彷徨う","skill":"フロストサイズジャッジメント","element":"水","code":"112-S002","kind":"start","skin":"幽霊船の海賊団","label":"幽霊船の海賊団","archive":false,"missing":false,"img":"p64","size":[1024,1024],"focus":[502,357,335]},{"id":113,"name":"シャフール","title":"静かなる砂塵の支配者","skill":"タイフォンズエンブレイス","element":"地","code":"113-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p65","size":[1024,1024],"focus":[512,362,360]},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p66","size":[1024,1024],"focus":[499,364,346]},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-B","kind":"scene","label":"杖を構える","skin":"","img":"p114","size":[816,816],"focus":[408,408,600],"frame":33},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-C","kind":"scene","label":"帽子の陰の横顔","skin":"","img":"p115","size":[816,816],"focus":[408,408,600],"frame":0},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-S033","kind":"start","skin":"学校指定：水練の法衣","label":"学校指定：水練の法衣","archive":false,"missing":false,"img":"p67","size":[1024,1024],"focus":[512,358,360]},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-S034","kind":"start","skin":"学校指定：白水の法衣","label":"学校指定：白水の法衣","archive":true,"missing":false,"img":"p68","size":[1024,1024],"focus":[512,358,360]},{"id":114,"name":"ルティア・マーニル","title":"久遠の探求者","skill":"クロノルクスエンド","element":"光","code":"114-S035","kind":"start","skin":"学校指定：泉桃の法衣","label":"学校指定：泉桃の法衣","archive":true,"missing":false,"img":"p69","size":[1024,1024],"focus":[512,358,360]},{"id":115,"name":"ザラムゴール","title":"漆黒纏う魂の先導者","skill":"カオスディメンション","element":"闇","code":"115-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p70","size":[1024,1024],"focus":[508,367,360]},{"id":116,"name":"ララノア","title":"幻影の燈火","skill":"ヘヴン オア ヘル","element":"火","code":"116-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p71","size":[1024,1024],"focus":[512,354,317]},{"id":116,"name":"ララノア","title":"幻影の燈火","skill":"ヘヴン オア ヘル","element":"火","code":"116-S032","kind":"start","skin":"幻像の魔術師","label":"幻像の魔術師","archive":false,"missing":false,"img":"p72","size":[1024,1024],"focus":[512,357,360]},{"id":117,"name":"ルルーテ","title":"巨亀の巫女","skill":"神亀アスピドティア","element":"水","code":"117-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p73","size":[1024,1024],"focus":[500,369,338]},{"id":117,"name":"ルルーテ","title":"巨亀の巫女","skill":"神亀アスピドティア","element":"水","code":"117-S017","kind":"start","skin":"ルルーテ（ベリー）","label":"ルルーテ（ベリー）","archive":true,"missing":false,"img":"p74","size":[1024,1024],"focus":[500,369,337]},{"id":117,"name":"ルルーテ","title":"巨亀の巫女","skill":"神亀アスピドティア","element":"水","code":"117-S018","kind":"start","skin":"ルルーテ（デビル）","label":"ルルーテ（デビル）","archive":false,"missing":false,"img":"p75","size":[1024,1024],"focus":[500,369,338]},{"id":117,"name":"ルルーテ","title":"巨亀の巫女","skill":"神亀アスピドティア","element":"水","code":"117-S019","kind":"start","skin":"ルルーテ（グリーン）","label":"ルルーテ（グリーン）","archive":true,"missing":false,"img":"p76","size":[1024,1024],"focus":[500,369,338]},{"id":118,"name":"ギルバート","title":"流転の語り部","skill":"龍姫に捧げる譚詩曲","element":"地","code":"118-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p77","size":[1024,1024],"focus":[502,359,355]},{"id":119,"name":"レティシア","title":"高潔なる慈愛の光","skill":"レディアントクロスレイ","element":"光","code":"119-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p78","size":[1024,1024],"focus":[510,359,355]},{"id":120,"name":"ハシュテッド","title":"黒き禁忌に触れし者","skill":"ピースオブアカシックレコード","element":"闇","code":"120-A","kind":"start","skin":"","label":"通常","archive":false,"missing":true,"img":"p79","size":[1024,1024],"focus":[509,361,360]},{"id":175,"name":"レイルス","title":"蒼き幻想の探索者","skill":"ヴォーテクスシェル","element":"水","code":"175-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p91","size":[1024,1024],"focus":[513,358,353]},{"id":178,"name":"イザドラ","title":"戦飢なる鷹の眼","skill":"グラウンド・ゼロ","element":"闇","code":"178-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p92","size":[1024,1024],"focus":[512,356,360]},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p98","size":[1024,1024],"focus":[505,365,355]},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-B","kind":"mini","label":"青の衣装・口を閉じた顔","skin":"","img":"p170","mask":"p171","half":false,"size":[512,512],"crop":[116,181,62,81],"focus":[147,221.5,121.5],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-C","kind":"mini","label":"青の衣装・掛け声","skin":"","img":"p170","mask":"p171","half":false,"size":[512,512],"crop":[190,7,59,82],"focus":[219.5,48,123],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-D","kind":"mini","label":"赤の衣装・口を閉じた顔","skin":"","img":"p172","mask":"p173","half":false,"size":[512,512],"crop":[269,2,53,58],"focus":[295.5,31,87],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-E","kind":"mini","label":"赤の衣装・掛け声","skin":"","img":"p172","mask":"p173","half":false,"size":[512,512],"crop":[302,62,54,61],"focus":[329,92.5,91.5],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-F","kind":"mini","label":"黄の衣装・口を閉じた顔","skin":"","img":"p174","mask":"p175","half":false,"size":[512,512],"crop":[246,73,54,62],"focus":[273,104,93],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-G","kind":"mini","label":"黄の衣装・掛け声","skin":"","img":"p174","mask":"p175","half":false,"size":[512,512],"crop":[172,164,54,64],"focus":[199,196,96],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-H","kind":"mini","label":"緑の衣装・口を閉じた顔","skin":"","img":"p176","mask":"p177","half":false,"size":[512,512],"crop":[82,363,63,66],"focus":[113.5,396,99],"guest":""},{"id":4001,"name":"サクヤ","title":"七色の霊刃使い","skill":"術式発動！！","element":"闇","code":"4001-I","kind":"mini","label":"緑の衣装・掛け声","skin":"","img":"p176","mask":"p177","half":false,"size":[512,512],"crop":[388,3,61,68],"focus":[418.5,37,102],"guest":""},{"id":4002,"name":"ローゼリンデ","title":"紅の戦巫女","skill":"ラグナロクの予兆","element":"火","code":"4002-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p99","size":[1024,1024],"focus":[500,360,355]},{"id":4003,"name":"アルティナ","title":"銀の森の妖精姫","skill":"ミリオンアローバースト","element":"地","code":"4003-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p100","size":[1024,1024],"focus":[519,355,375]},{"id":5000,"name":"リリヴィス","title":"祭夜を舞う魅惑の翼","skill":"クリムゾンブロウキス","element":"闇","code":"5000-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p101","size":[1024,1024],"focus":[504,364,346],"twins":true},{"id":5001,"name":"リオーネ","title":"静寂を破る戯弓","skill":"ダイアモンドディザスター","element":"闇","code":"5001-A","kind":"start","skin":"","label":"通常","archive":true,"missing":true,"img":"p102","size":[1024,1024],"focus":[491,366,355],"twins":true},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p103","size":[1024,1024],"focus":[511,367,360]},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-B","kind":"scene","label":"剣を振るう横顔","skin":"","img":"p120","size":[816,816],"focus":[408,408,600],"frame":10},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-C","kind":"scene","label":"剣を掲げて目を閉じる","skin":"","img":"p178","mask":null,"half":false,"size":[512,512],"crop":[0,128,512,256],"focus":[256,256,512],"guest":""},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-D","kind":"scene","label":"目を開く瞬間","skin":"","img":"p179","mask":null,"half":false,"size":[512,512],"crop":[0,0,512,404],"focus":[256,202,606],"guest":""},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-E","kind":"scene","label":"目を閉じた正面の顔","skin":"","img":"p180","mask":"p181","half":false,"size":[512,512],"crop":[353,0,155,170],"focus":[430.5,85,255],"guest":""},{"id":5002,"name":"ロラン","title":"炎纏の王国騎士","skill":"グローリーオブレーヴァテイン","element":"火","code":"5002-F","kind":"scene","label":"正面をにらむ顔","skin":"","img":"p180","mask":"p181","half":false,"size":[512,512],"crop":[353,292,155,166],"focus":[430.5,375,249],"guest":""},{"id":5003,"name":"エリス","title":"聖夜に舞う赤き風","skill":"ゲットバッククリスマス","element":"水","code":"5003-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p104","size":[1024,1024],"focus":[513,357,360]},{"id":5004,"name":"アマナ","title":"聖夜に咲く祝福の花","skill":"ヒーリングオーナメント","element":"地","code":"5004-A","kind":"start","skin":"","label":"通常","archive":true,"missing":true,"img":"p105","size":[1024,1024],"focus":[511,358,360]},{"id":5005,"name":"ミーユ","title":"甘き夢見る恋風の","skill":"ヒートハートビート","element":"地","code":"5005-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p106","size":[1024,1024],"focus":[506,357,362]},{"id":5006,"name":"エミル","title":"無垢なる甘き親愛","skill":"ケーキカットストローク","element":"水","code":"5006-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p107","size":[1024,1024],"focus":[508,360,360]},{"id":5006,"name":"エミル","title":"無垢なる甘き親愛","skill":"ケーキカットストローク","element":"水","code":"5006-B","kind":"scene","label":"ケーキを見てびっくり","skin":"","img":"p182","mask":"p182","half":true,"size":[512,512],"crop":[0,0,512,256],"focus":[159,140,231],"guest":""},{"id":5007,"name":"アルド","title":"白嵐の王国騎士団長","skill":"ミストラルエンド","element":"地","code":"5007-A","kind":"start","skin":"","label":"通常","archive":false,"missing":false,"img":"p108","size":[1024,1024],"focus":[513,356,360]},{"id":5007,"name":"アルド","title":"白嵐の王国騎士団長","skill":"ミストラルエンド","element":"地","code":"5007-B","kind":"scene","label":"大剣を振り上げる","skin":"","img":"p121","size":[816,816],"focus":[408,408,600],"frame":79},{"id":5007,"name":"アルド","title":"白嵐の王国騎士団長","skill":"ミストラルエンド","element":"地","code":"5007-C","kind":"scene","label":"腕の陰から見据える","skin":"","img":"p122","size":[816,816],"focus":[408,408,600],"frame":59},{"id":5007,"name":"アルド","title":"白嵐の王国騎士団長","skill":"ミストラルエンド","element":"地","code":"5007-D","kind":"scene","label":"上空から見下ろす","skin":"","img":"p123","size":[816,816],"focus":[408,408,600],"frame":0},{"id":5007,"name":"アルド","title":"白嵐の王国騎士団長","skill":"ミストラルエンド","element":"地","code":"5007-E","kind":"scene","label":"腕の向こうから見据える","skin":"","img":"p183","mask":null,"half":false,"size":[512,512],"crop":[0,0,512,512],"focus":[256,256,768],"guest":""}],"hero":"146-D"};
+const hosted=document.documentElement.hasAttribute('data-gallery-site');
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const labels={start:'発動時',scene:'奥義中',guest:'共演',mini:'ミニ',ref:'資料のみ'};
+const storage='soku-ougi-choices-1', byCode=new Map(all.map(t=>[t.code,t]));
+let list=all, current, mode='all', fav=new Set(), timer;
+try{fav=new Set(JSON.parse(localStorage.getItem(storage)||'[]').filter(code=>byCode.has(code)))}catch{}
+const urls=new Map();
+function src(id,mask=false){
+  const el=$(id);
+  if(el.dataset.src) return el.dataset.src;
+  const key=id+(mask?'mask':'');
+  if(!urls.has(key)){
+    if(mask) urls.set(key,'data:image/png;base64,'+el.textContent);
+    else{
+      const bytes=Uint8Array.fromBase64 ? Uint8Array.fromBase64(el.textContent) : Uint8Array.from(atob(el.textContent),ch=>ch.charCodeAt(0));
+      urls.set(key,URL.createObjectURL(new Blob([bytes],{type:'image/png'})));
+    }
+  }
+  return urls.get(key);
+}
+function face(item,lazy=false,wide=false){
+  const [w,h]=item.size,[x,y,cw,ch]=item.crop||[0,0,w,h];
+  const [cx,cy,width]=item.focus, fw=wide?Math.min(width*1.08,w):width, fh=fw/1.5;
+  const pct=v=>(v*100).toFixed(4)+'%';
+  const box='left:'+pct(.5+(x-cx)/fw)+';top:'+pct(.5+(y-cy)/fh)+';width:'+pct(cw/fw)+';height:'+pct(ch/fh);
+  const defer=lazy && observer;
+  const mask=item.mask?(!defer?'mask-image:url('+src(item.mask,true)+');':'')+(item.half?'mask-size:100% 200%;mask-position:0 100%;':''):'';
+  const css='width:'+pct(w/cw)+';height:'+pct(h/ch)+';left:'+pct(-x/cw)+';top:'+pct(-y/ch)+';'+mask+(item.half?'height:100%;object-fit:cover;object-position:top;':'');
+  const location=defer?'data-image="'+item.img+'"'+(item.mask?' data-mask="'+item.mask+'"':''):'src="'+src(item.img)+'"';
+  return '<span class="face '+esc(item.element)+'"><i style="'+box+'"><img '+location+' decoding="'+(lazy?'async':'auto')+'" alt="'+esc(item.name+'　'+item.label)+'" style="'+css+'"></i></span>';
+}
+const observer=window.IntersectionObserver && new IntersectionObserver(entries=>{
+  for(const e of entries){
+    const img=e.target;
+    if(e.isIntersecting && img.isConnected && img.dataset.image){
+      if(img.dataset.mask)img.style.maskImage='url('+src(img.dataset.mask,true)+')';
+      img.src=src(img.dataset.image);
+      delete img.dataset.image;
+      observer.unobserve(img);
+    }
+  }
+},{rootMargin:hosted?'280px 0px':'1250px 0px'});
+function favButton(t){
+  const on=fav.has(t.code);
+  return '<button class="fav'+(on?' on':'')+'" data-save="'+t.code+'" aria-pressed="'+on+'" aria-label="'+esc(t.name+' '+t.code)+' を候補に追加">'+(on?'♥':'♡')+'</button>';
+}
+function card(t,index){
+  const tag=t.kind==='ref'?'資料のみ':t.archive?'公開資料':t.missing?'演出未確認':'';
+  return '<div class="card" data-kind="'+t.kind+'"><button class="choose" data-code="'+t.code+'">'+face(t,index>=(hosted?2:16))+
+    (tag?'<span class="flag">'+tag+'</span>':'')+
+    '<span class="detail"><span class="row"><span class="name">'+esc(t.name)+'</span><span class="code">'+t.code+'</span></span>'+
+    '<span class="variant"><span class="kind">'+labels[t.kind]+'</span>'+esc(t.twins && !t.skin && t.kind==='start'?t.title:t.label)+'</span></span></button>'+favButton(t)+'</div>';
+}
+function normalize(s){
+  return s.normalize('NFKC').toLowerCase().replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)).replace(/[\s・=＝ー‐—-]/g,'');
+}
+const select=$('unit'), search=$('search'), dialog=$('detail');
+for(const t of all.filter(t=>t.kind==='start'&&!t.skin).sort((a,b)=>a.name.localeCompare(b.name,'ja'))){
+  select.add(new Option(t.name+(t.twins?'（'+t.title+'）':''),t.id));
+}
+const matches={all:()=>true,scene:t=>['scene','guest'].includes(t.kind),start:t=>t.kind==='start',costume:t=>t.skin,
+  mini:t=>['mini','ref'].includes(t.kind),fav:t=>fav.has(t.code)};
+function refresh(){
+  const q=normalize(search.value);
+  list=all.filter(t=>matches[mode](t)&&(!select.value||String(t.id)===select.value)&&(!q||normalize([t.name,t.title,t.skill,t.guest,t.label,t.code,t.skin].join(' ')).includes(q)));
+  for(const b of document.querySelectorAll('[data-filter]')) b.setAttribute('aria-pressed',b.dataset.filter===mode);
+  $('shortlist').textContent=(fav.size?'♥':'♡')+' 候補 '+fav.size;
+  $('reset').hidden=mode==='all'&&!q&&!select.value;
+  const n=new Set(list.map(t=>t.id)).size;
+  $('count').innerHTML='<strong>'+n+' ユニット　'+list.length+' 枚</strong><span>'+($('reset').hidden?'同名の別バージョン・衣装を含む':'全 '+all.length+' 枚中')+'</span>';
+  observer?.disconnect();
+  $('grid').innerHTML=list.map(card).join('')||'<div class="empty">'+(mode==='fav'&&!fav.size?'画像右上の ♡ を押すと、ここで見比べられます。':'見つかりませんでした。絞り込みを解除してお試しください。')+'</div>';
+  for(const img of $('grid').querySelectorAll('[data-image]')) observer.observe(img);
+}
+function reset(modeNext='all'){
+  mode=modeNext; search.value='';select.value='';refresh();
+}
+function filter(){
+  refresh();
+  window.scrollTo(0,Math.min(scrollY,document.querySelector('header').offsetHeight));
+}
+function show(item){
+  if(!item)return;
+  if(!list.includes(item))reset();
+  current=item;
+  if(hosted && location.hash!=='#'+item.code)history.replaceState(null,'','#'+item.code);
+  $('detailTitle').textContent=item.name;
+  $('selected').textContent=item.code;
+  $('detailFace').innerHTML=face(item);
+  $('sample').innerHTML=face(item,false,true);
+  const e=item.kind==='ref'?'原画では透過マスクで非表示。演出での使用は確認できません。':
+    item.archive?'公開資料 Sokulibe-Data の原画':item.frame!=null?'保存データのモデルから描画　フレーム '+item.frame:'保存データの原画';
+  $('desc').innerHTML='<b>'+esc((item.guest?'共演先の奥義　':'')+(item.guest||item.skill)+'　／　'+item.label)+'</b>'+
+    esc([item.title,labels[item.kind],item.skin!==item.label&&item.skin,e,item.missing?'奥義中の追加表情は未確認':''].filter(Boolean).join('　·　'));
+  $('pos').textContent=(list.indexOf(item)+1)+' / '+list.length;
+  $('prev').disabled=$('next').disabled=list.length<2;
+  $('save').textContent=fav.has(item.code)?'♥':'♡';
+  $('save').classList.toggle('on',fav.has(item.code));
+  $('save').setAttribute('aria-label',fav.has(item.code)?'候補から外す':'候補に追加');
+  $('copy').textContent=item.code+' をコピー';
+  if(!dialog.open)dialog.showModal();
+  dialog.scrollTop=0;
+}
+function step(d){
+  if(list.length)show(list[(list.indexOf(current)+d+list.length)%list.length]);
+}
+function toggle(code){
+  if(fav.has(code))fav.delete(code);else fav.add(code);
+  try{localStorage.setItem(storage,JSON.stringify([...fav]))}catch{}
+  const i=list.indexOf(byCode.get(code));
+  if(mode==='fav')refresh();
+  else{
+    const node=document.querySelector('[data-save="'+code+'"]');
+    if(node)node.outerHTML=favButton(byCode.get(code));
+    $('shortlist').textContent=(fav.size?'♥':'♡')+' 候補 '+fav.size;
+  }
+  if(dialog.open){
+    if(!list.length)dialog.close();
+    else show(list[Math.min(i,list.length-1)]);
+  }
+}
+$('grid').addEventListener('click',e=>{
+  const target=e.target.closest('button');
+  if(!target)return;
+  if(target.dataset.save)toggle(target.dataset.save);
+  else show(byCode.get(target.dataset.code));
+});
+$('save').onclick=()=>toggle(current.code);
+$('close').onclick=()=>dialog.close();
+if(hosted){
+  dialog.addEventListener('close',()=>{
+    if(!dialog.open && byCode.has(location.hash.slice(1)))history.replaceState(null,'',location.pathname+location.search);
+  });
+  window.addEventListener('hashchange',()=>{
+    const item=byCode.get(location.hash.slice(1));
+    if(item)show(item);else dialog.close();
+  });
+}
+$('prev').onclick=()=>step(-1);
+$('next').onclick=()=>step(1);
+dialog.addEventListener('keydown',e=>{
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+});
+dialog.addEventListener('click',e=>{if(e.target===dialog){
+  const r=dialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+}});
+$('copy').onclick=async()=>{
+  const value=current.code;
+  let done=false;
+  try{await navigator.clipboard.writeText(value);done=true}catch{
+    const range=document.createRange();range.selectNodeContents($('selected'));
+    const s=getSelection();s.removeAllRanges();s.addRange(range);
+    try{done=document.execCommand('copy')}catch{}
+  }
+  if(current.code!==value)return;
+  $('copy').textContent=done?'コピーしました　'+value:'選択した番号をコピーしてください';
+  clearTimeout(timer);
+  timer=setTimeout(()=>{$('copy').textContent=current.code+' をコピー'},2200);
+};
+$('heroLink').onclick=()=>show(byCode.get(hero));
+$('lead').innerHTML='<img alt="" src="'+src(byCode.get(hero).img)+'">';
+$('reset').onclick=()=>reset();
+for(const b of document.querySelectorAll('[data-filter]')) b.onclick=()=>{mode=b.dataset.filter;filter()};
+search.oninput=select.onchange=filter;
+const z=stats.types;
+$('coverage').innerHTML='<p>★4の登録名は'+stats.names+'人。同名で二つ名が異なるユニットを分けると'+stats.units+'件です。発動時は通常'+stats.units+'枚、衣装'+(z.start-stats.units)+'枚。奥義中のカットインと共演は'+(z.scene+z.guest)+'枚、ミニキャラは'+z.mini+'枚、原画にだけ残る資料は'+z.ref+'枚です。表情が同じ連続フレームはまとめました。</p>'+
+  '<p>端末の保存データに発動時の原画がなかった'+stats.archive+'枚は、Sokulibe-Data の公開画像を使用しました。通常版'+stats.missing+'件と専用演出のある衣装'+stats.skinMissing+'件は演出ファイルがなく、追加の表情があるか確認できません。顔を選ぶと出典を確認できます。</p>'+
+  '<p>'+(hosted?'表情を拡大した状態でページのURLを共有すると、同じ表情を直接開けます。':'選択番号をコピーしてチャットでお知らせください。')+'お知らせの見本は仮の配置です。候補はこのブラウザー内に保存し、ゲームには反映しません。</p>';
+refresh();
+if(byCode.has(location.hash.slice(1)))show(byCode.get(location.hash.slice(1)));
+</script>
+</body></html>

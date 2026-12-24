@@ -4,6 +4,8 @@ Windows 0.16.30　／　Android 2.1.6-arm64.48
 
 [Android APK · ダウンロード / 下載 / Download](https://drive.google.com/drive/folders/1W9ToUiKuNaa7KmfpKZcvU3ByoIfUJ2Kt)
 
+[★4 奥義の表情図鑑](https://chl-work.github.io/sokulibe-updates/ultimate-faces/)
+
 2026-12-24　·　No. 4
 
 ## 個人リメイク版　お知らせ
