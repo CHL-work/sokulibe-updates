@@ -2,7 +2,7 @@
 
 Windows 0.16.29　／　Android 2.1.6-arm64.46
 
-2026-12-24　·　No. 1
+2026-12-24　·　No. 2
 
 ## 個人リメイク版　お知らせ
 
@@ -14,9 +14,9 @@ Windows 0.16.29　／　Android 2.1.6-arm64.46
 
 当時の32ビット版を解析し、Android向けに64ビット版を一から作り直しました。<br>解析に使ったデータに欠損があり、一部のステージと数人のキャラクターは未収録です。
 
-**Android**　お知らせの自動更新に対応しました。今後、APKの更新が必要な場合はゲーム内でお知らせします。
+**Android**　開発版45以前の方は、アプリを削除せずに開発版46の APK を上書きしてください。以降は、新しい APK が必要なときにゲーム内でお知らせします。
 
-**Windows**　お知らせの自動更新に対応しました。ゲームを終了してから新版を起動してください。
+**Windows**　0.16.28 以前の方は、ゲームを終了し、0.16.29 に更新するとお知らせが自動で届きます。
 
 もう一度、この空での冒険をお楽しみください！
 
@@ -30,9 +30,9 @@ Windows 0.16.29　／　Android 2.1.6-arm64.46
 
 我用逆向工程分析咗當年嘅 32 位元版，再為 Android 由頭重製咗 64 位元版。<br>由於搵得返嘅遊戲資料唔齊，部分關卡同幾位角色暫時未能收錄。
 
-**Android**　支援自動更新公告。日後需要更新 APK 時，遊戲入面會有提示。
+**Android**　用緊開發版 45 或之前版本嘅玩家，請直接安裝開發版 46 嘅 APK，唔好刪除原有遊戲。之後需要更新 APK 時，遊戲入面會有提示。
 
-**Windows**　支援自動更新公告。請先關閉遊戲，再開啟新版。
+**Windows**　用緊 0.16.28 或之前版本嘅玩家，請先關閉遊戲，再更新至 0.16.29，就可以自動收到公告。
 
 玩得開心
 
@@ -46,8 +46,8 @@ I made this unofficial remake of Sokulibe as a fan.<br>I also run the multiplaye
 
 I reverse\-engineered the original 32\-bit game and rebuilt it for 64\-bit Android.<br>The backup was incomplete, so some stages and a few characters are missing.
 
-**Android**　Adds automatic news updates. When a new APK is needed, a notice will appear in the game.
+**Android**　On build 45 or earlier, install the build 46 APK over the existing app. Do not uninstall first. Future APK updates will be announced in the game.
 
-**Windows**　Adds automatic news updates. Close the game before launching the new version.
+**Windows**　On 0.16.28 or earlier, close the game and update to 0.16.29 to receive news automatically.
 
 Enjoy the game\!

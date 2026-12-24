@@ -1,7 +1,7 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 1,
+    "revision": 2,
     "published": "2026-12-24",
     "expires": "2031-01-01",
     "notice": {
@@ -45,22 +45,22 @@
       "windows": {
         "version": "0.16.29",
         "notes": {
-          "ja": "お知らせの自動更新に対応しました。ゲームを終了してから新版を起動してください。",
-          "zh-HK": "支援自動更新公告。請先關閉遊戲，再開啟新版。",
-          "en": "Adds automatic news updates. Close the game before launching the new version."
+          "ja": "0.16.28 以前の方は、ゲームを終了し、0.16.29 に更新するとお知らせが自動で届きます。",
+          "zh-HK": "用緊 0.16.28 或之前版本嘅玩家，請先關閉遊戲，再更新至 0.16.29，就可以自動收到公告。",
+          "en": "On 0.16.28 or earlier, close the game and update to 0.16.29 to receive news automatically."
         }
       },
       "android": {
         "version": "2.1.6-arm64.46",
         "versionCode": 93,
         "notes": {
-          "ja": "お知らせの自動更新に対応しました。今後、APKの更新が必要な場合はゲーム内でお知らせします。",
-          "zh-HK": "支援自動更新公告。日後需要更新 APK 時，遊戲入面會有提示。",
-          "en": "Adds automatic news updates. When a new APK is needed, a notice will appear in the game."
+          "ja": "開発版45以前の方は、アプリを削除せずに開発版46の APK を上書きしてください。以降は、新しい APK が必要なときにゲーム内でお知らせします。",
+          "zh-HK": "用緊開發版 45 或之前版本嘅玩家，請直接安裝開發版 46 嘅 APK，唔好刪除原有遊戲。之後需要更新 APK 時，遊戲入面會有提示。",
+          "en": "On build 45 or earlier, install the build 46 APK over the existing app. Do not uninstall first. Future APK updates will be announced in the game."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "+/Oyr4ccWLlWmwalc8dBFaSizw/cvfwtBy7qt8qTHSSsBmBZwJNWVyM8XHGKggWhlEaU4HvT1xmWo6Cv47NAAw=="
+  "signature": "mwiAwtXETIXzqeYQ9hHYjWXdNiIv76ddxu65kcWCoSkuFYq/rdFiSVNdrOB6VyL3BVlZdxc2WUAB7qOBZDwpAg=="
 }
