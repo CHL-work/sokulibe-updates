@@ -1,7 +1,7 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 3,
+    "revision": 4,
     "published": "2026-12-24",
     "expires": "2031-01-01",
     "notice": {
@@ -43,24 +43,24 @@
     },
     "releases": {
       "windows": {
-        "version": "0.16.29",
+        "version": "0.16.30",
         "notes": {
-          "ja": "0.16.28 以前の方は、ゲームを終了し、0.16.29 に更新するとお知らせが自動で届きます。",
-          "zh-HK": "用緊 0.16.28 或之前版本嘅玩家，請先關閉遊戲，再更新至 0.16.29，就可以自動收到公告。",
-          "en": "On 0.16.28 or earlier, close the game and update to 0.16.29 to receive news automatically."
+          "ja": "初めて遊ぶときに「player#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。",
+          "zh-HK": "第一次玩會自動改名做「player#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。",
+          "en": "New players start with “player#” and six random digits. Change your name in その他. Joining with a four-digit invite code now keeps your own name."
         }
       },
       "android": {
-        "version": "2.1.6-arm64.47",
-        "versionCode": 94,
+        "version": "2.1.6-arm64.48",
+        "versionCode": 95,
         "notes": {
-          "ja": "ホーム画面のアイコンを一新しました。丸い枠いっぱいにキャラクターが表示され、テーマアイコンにも対応しました。",
-          "zh-HK": "主畫面嘅圖示換咗新樣！角色會填滿圓形圖示，亦支援跟手機主題轉色。",
-          "en": "The new app icon fills the round frame on your home screen and supports themed icons."
+          "ja": "初めて遊ぶときに「player#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。",
+          "zh-HK": "第一次玩會自動改名做「player#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。",
+          "en": "New players start with “player#” and six random digits. Change your name in その他. Joining with a four-digit invite code now keeps your own name."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "20y7i2jtvlPyMiy5zoRfCdS6dM5GUQXoK4bmRY+mXSgXUCp5eN5vPjHMHKfM4nyRiyb24Ilcs2fi1ARzb/YaDg=="
+  "signature": "asnZ4ZyIGjs8P4TIrX6myi1Yan0TW/O/oyHYz/oDL6t8TQ3H8vL2I7u+C0ImJ7O7naIbwh8u9jhP2VReqpGPDg=="
 }

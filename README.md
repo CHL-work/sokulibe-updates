@@ -1,10 +1,10 @@
 # 蒼空のリベラシオン　個人リメイク版
 
-Windows 0.16.29　／　Android 2.1.6-arm64.47
+Windows 0.16.30　／　Android 2.1.6-arm64.48
 
 [Android APK · ダウンロード / 下載 / Download](https://drive.google.com/drive/folders/1W9ToUiKuNaa7KmfpKZcvU3ByoIfUJ2Kt)
 
-2026-12-24　·　No. 3
+2026-12-24　·　No. 4
 
 ## 個人リメイク版　お知らせ
 
@@ -16,9 +16,9 @@ Windows 0.16.29　／　Android 2.1.6-arm64.47
 
 当時の32ビット版を解析し、Android向けに64ビット版を一から作り直しました。<br>解析に使ったデータに欠損があり、一部のステージと数人のキャラクターは未収録です。
 
-**Android**　ホーム画面のアイコンを一新しました。丸い枠いっぱいにキャラクターが表示され、テーマアイコンにも対応しました。
+**Android**　初めて遊ぶときに「player\#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。
 
-**Windows**　0.16.28 以前の方は、ゲームを終了し、0.16.29 に更新するとお知らせが自動で届きます。
+**Windows**　初めて遊ぶときに「player\#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。
 
 もう一度、この空での冒険をお楽しみください！
 
@@ -32,9 +32,9 @@ Windows 0.16.29　／　Android 2.1.6-arm64.47
 
 我用逆向工程分析咗當年嘅 32 位元版，再為 Android 由頭重製咗 64 位元版。<br>由於搵得返嘅遊戲資料唔齊，部分關卡同幾位角色暫時未能收錄。
 
-**Android**　主畫面嘅圖示換咗新樣！角色會填滿圓形圖示，亦支援跟手機主題轉色。
+**Android**　第一次玩會自動改名做「player\#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。
 
-**Windows**　用緊 0.16.28 或之前版本嘅玩家，請先關閉遊戲，再更新至 0.16.29，就可以自動收到公告。
+**Windows**　第一次玩會自動改名做「player\#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。
 
 玩得開心
 
@@ -48,8 +48,8 @@ I made this unofficial remake of Sokulibe as a fan.<br>I also run the multiplaye
 
 I reverse\-engineered the original 32\-bit game and rebuilt it for 64\-bit Android.<br>The backup was incomplete, so some stages and a few characters are missing.
 
-**Android**　The new app icon fills the round frame on your home screen and supports themed icons.
+**Android**　New players start with “player\#” and six random digits. Change your name in その他. Joining with a four\-digit invite code now keeps your own name.
 
-**Windows**　On 0.16.28 or earlier, close the game and update to 0.16.29 to receive news automatically.
+**Windows**　New players start with “player\#” and six random digits. Change your name in その他. Joining with a four\-digit invite code now keeps your own name.
 
 Enjoy the game\!
