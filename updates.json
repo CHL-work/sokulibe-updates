@@ -1,7 +1,7 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 2,
+    "revision": 3,
     "published": "2026-12-24",
     "expires": "2031-01-01",
     "notice": {
@@ -51,16 +51,16 @@
         }
       },
       "android": {
-        "version": "2.1.6-arm64.46",
-        "versionCode": 93,
+        "version": "2.1.6-arm64.47",
+        "versionCode": 94,
         "notes": {
-          "ja": "開発版45以前の方は、アプリを削除せずに開発版46の APK を上書きしてください。以降は、新しい APK が必要なときにゲーム内でお知らせします。",
-          "zh-HK": "用緊開發版 45 或之前版本嘅玩家，請直接安裝開發版 46 嘅 APK，唔好刪除原有遊戲。之後需要更新 APK 時，遊戲入面會有提示。",
-          "en": "On build 45 or earlier, install the build 46 APK over the existing app. Do not uninstall first. Future APK updates will be announced in the game."
+          "ja": "ホーム画面のアイコンを一新しました。丸い枠いっぱいにキャラクターが表示され、テーマアイコンにも対応しました。",
+          "zh-HK": "主畫面嘅圖示換咗新樣！角色會填滿圓形圖示，亦支援跟手機主題轉色。",
+          "en": "The new app icon fills the round frame on your home screen and supports themed icons."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "mwiAwtXETIXzqeYQ9hHYjWXdNiIv76ddxu65kcWCoSkuFYq/rdFiSVNdrOB6VyL3BVlZdxc2WUAB7qOBZDwpAg=="
+  "signature": "20y7i2jtvlPyMiy5zoRfCdS6dM5GUQXoK4bmRY+mXSgXUCp5eN5vPjHMHKfM4nyRiyb24Ilcs2fi1ARzb/YaDg=="
 }
