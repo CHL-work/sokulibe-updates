@@ -1,7 +1,7 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 5,
+    "revision": 6,
     "published": "2026-12-25",
     "expires": "2031-01-01",
     "notice": {
@@ -13,7 +13,7 @@
         "bugs": "不具合が残っている場合があります。ご報告はこちらへ",
         "data": "当時のゲームデータが端末に残っている方は、ぜひご連絡ください",
         "closing": "もう一度、この空での冒険をお楽しみください！",
-        "news": "Android v49のロード画面にミリアが登場！　読み込みが終わると、そのままゲームが始まります。\n公開ルームは「イベント」から。「みんなで」で作成し、「ルームを探す」で参加できます。\n仲間限定の4桁招待は、Android v49の「その他」→「お知らせ」の一番下にあります。\nお知らせは自動で更新されます。オフラインでも「ひとりで」遊べます。"
+        "news": "戦闘を再開すると読み込みが100％で止まることがあったため、Android版とWindows版を更新しました。中断した戦闘を続けたい方は、更新後に「復帰」を選んでください。「キャンセル」を選ぶと、その戦闘の進行状況は失われます。\n協力プレイはゲーム内の「イベント」から。「みんなで」で部屋を作り、「ルームを探す」で参加できます。"
       },
       "zh-HK": {
         "label": "個人重製版　公告",
@@ -23,7 +23,7 @@
         "bugs": "遊戲可能仲有問題，遇到嘅話請電郵畀我",
         "data": "如果你部手機仲有當年嘅遊戲資料，請聯絡我",
         "closing": "玩得開心",
-        "news": "Android v49 載入時會見到ミリア，載入完就會自動入遊戲。\n喺「イベント」揀「みんなで」開公開房，或者揀「ルームを探す」入房。\n想同朋友玩，喺 Android v49 入「その他」→「お知らせ」，拉到最底就可以用四位數字邀請碼。\n公告會自動更新。冇網絡都可以照玩單人模式。"
+        "news": "Android 同 Windows 版都更新咗，修正咗繼續戰鬥時卡喺 100% 嘅問題。想接住上次場戰鬥，更新後請揀「復帰」。揀「キャンセル」會放棄嗰場戰鬥嘅進度。\n想同朋友玩，入遊戲去「イベント」，揀「みんなで」開房，或者揀「ルームを探す」入房。"
       },
       "en": {
         "label": "Personal Remake",
@@ -33,7 +33,7 @@
         "bugs": "Found a bug? Please email me a description.",
         "data": "Still have the original game data on your phone? Please get in touch.",
         "closing": "Enjoy the game!",
-        "news": "ミリア greets you on the Android v49 loading screen. The game starts automatically when loading finishes.\nIn イベント, choose みんなで to host a public room or ルームを探す to join one.\nFor a private room on Android v49, open その他 → お知らせ and scroll to the bottom to create or enter a four-digit code.\nNews updates automatically. You can play solo offline."
+        "news": "We updated Android and Windows to fix a freeze at 100% when resuming a battle. Choose 復帰 after updating to keep playing. キャンセル discards that battle’s progress.\nFor co-op, go to イベント in the game. Choose みんなで to host or ルームを探す to join."
       }
     },
     "footer": {
@@ -43,24 +43,24 @@
     },
     "releases": {
       "windows": {
-        "version": "0.16.30",
+        "version": "0.16.33",
         "notes": {
-          "ja": "初めて遊ぶときに「player#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。",
-          "zh-HK": "第一次玩會自動改名做「player#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。",
-          "en": "New players start with “player#” and six random digits. Change your name in その他. Joining with a four-digit invite code now keeps your own name."
+          "ja": "0.16.33ではランチャーの協力プレイメニューを外しました。接続先は「設定」から変更できます。",
+          "zh-HK": "0.16.33 移除咗啟動器嘅多人遊戲選單。要改伺服器網址可以入「設定」。",
+          "en": "In 0.16.33, co-op starts in the game. You can still change the server URL in Settings."
         }
       },
       "android": {
-        "version": "2.1.6-arm64.49",
-        "versionCode": 96,
+        "version": "2.1.6-arm64.50",
+        "versionCode": 97,
         "notes": {
-          "ja": "起動時の「協力プレイ」ボタンをなくし、ゲーム内から参加できるようにしました。v48に上書きすると名前とセーブデータを引き継げます。",
-          "zh-HK": "啟動時唔再顯示「協力プレイ」按鈕，入遊戲就可以組隊。直接覆蓋 v48 會保留你嘅名同存檔。",
-          "en": "The 協力プレイ button is gone from the loading screen. Start co-op in the game. Updating over v48 keeps your name and save."
+          "ja": "v50は今のアプリを削除せずに上書きしてください。名前とセーブデータを引き継げます。",
+          "zh-HK": "直接安裝 v50 覆蓋舊版，唔好刪咗原本個 App，咁就可以保留名同存檔。",
+          "en": "Install v50 over your current app to keep your name and save. Do not uninstall first."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "AZjZyyCtqiEGm16FymU7gXKQVhD99dKa6m6zNVyUjmPPtQRahliRLsbdQNbBWPMsaycYxjstwpvcBdFyeDOgBw=="
+  "signature": "pWQKLFSaRTerqY5X7kGRdgO6DJtBS7c+6ZdWGVe3zwbZSVVi8iJv+Pg50ytuMcPlbwqxYIag1FkuH0b3F1QCDQ=="
 }
