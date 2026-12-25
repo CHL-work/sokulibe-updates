@@ -1,8 +1,8 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 4,
-    "published": "2026-12-24",
+    "revision": 5,
+    "published": "2026-12-25",
     "expires": "2031-01-01",
     "notice": {
       "ja": {
@@ -13,7 +13,7 @@
         "bugs": "不具合が残っている場合があります。ご報告はこちらへ",
         "data": "当時のゲームデータが端末に残っている方は、ぜひご連絡ください",
         "closing": "もう一度、この空での冒険をお楽しみください！",
-        "news": "お知らせは自動で更新されます。オフラインでも「ひとりで」遊べます。"
+        "news": "Android v49のロード画面にミリアが登場！　読み込みが終わると、そのままゲームが始まります。\n公開ルームは「イベント」から。「みんなで」で作成し、「ルームを探す」で参加できます。\n仲間限定の4桁招待は、Android v49の「その他」→「お知らせ」の一番下にあります。\nお知らせは自動で更新されます。オフラインでも「ひとりで」遊べます。"
       },
       "zh-HK": {
         "label": "個人重製版　公告",
@@ -23,7 +23,7 @@
         "bugs": "遊戲可能仲有問題，遇到嘅話請電郵畀我",
         "data": "如果你部手機仲有當年嘅遊戲資料，請聯絡我",
         "closing": "玩得開心",
-        "news": "公告會自動更新。冇網絡都可以照玩單人模式。"
+        "news": "Android v49 載入時會見到ミリア，載入完就會自動入遊戲。\n喺「イベント」揀「みんなで」開公開房，或者揀「ルームを探す」入房。\n想同朋友玩，喺 Android v49 入「その他」→「お知らせ」，拉到最底就可以用四位數字邀請碼。\n公告會自動更新。冇網絡都可以照玩單人模式。"
       },
       "en": {
         "label": "Personal Remake",
@@ -33,7 +33,7 @@
         "bugs": "Found a bug? Please email me a description.",
         "data": "Still have the original game data on your phone? Please get in touch.",
         "closing": "Enjoy the game!",
-        "news": "News updates automatically. You can play solo even when offline."
+        "news": "ミリア greets you on the Android v49 loading screen. The game starts automatically when loading finishes.\nIn イベント, choose みんなで to host a public room or ルームを探す to join one.\nFor a private room on Android v49, open その他 → お知らせ and scroll to the bottom to create or enter a four-digit code.\nNews updates automatically. You can play solo offline."
       }
     },
     "footer": {
@@ -51,16 +51,16 @@
         }
       },
       "android": {
-        "version": "2.1.6-arm64.48",
-        "versionCode": 95,
+        "version": "2.1.6-arm64.49",
+        "versionCode": 96,
         "notes": {
-          "ja": "初めて遊ぶときに「player#」と6桁の数字で名前が付きます。「その他」から変更できます。4桁の招待コードで参加したときも、自分の名前が表示されます。",
-          "zh-HK": "第一次玩會自動改名做「player#」加六位數字，之後可以喺「その他」改名。用四位數字邀請碼入房，都會顯示你自己嘅名。",
-          "en": "New players start with “player#” and six random digits. Change your name in その他. Joining with a four-digit invite code now keeps your own name."
+          "ja": "起動時の「協力プレイ」ボタンをなくし、ゲーム内から参加できるようにしました。v48に上書きすると名前とセーブデータを引き継げます。",
+          "zh-HK": "啟動時唔再顯示「協力プレイ」按鈕，入遊戲就可以組隊。直接覆蓋 v48 會保留你嘅名同存檔。",
+          "en": "The 協力プレイ button is gone from the loading screen. Start co-op in the game. Updating over v48 keeps your name and save."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "asnZ4ZyIGjs8P4TIrX6myi1Yan0TW/O/oyHYz/oDL6t8TQ3H8vL2I7u+C0ImJ7O7naIbwh8u9jhP2VReqpGPDg=="
+  "signature": "AZjZyyCtqiEGm16FymU7gXKQVhD99dKa6m6zNVyUjmPPtQRahliRLsbdQNbBWPMsaycYxjstwpvcBdFyeDOgBw=="
 }
