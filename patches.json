@@ -1,8 +1,18 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 1,
-    "android": []
+    "revision": 2,
+    "android": [
+      {
+        "baseCode": 101,
+        "baseSha256": "5aaf37e3d21bc9b90bc2d856616f746e2012a1833fe5c876f6d6f8f7c4ea3eaa",
+        "versionCode": 102,
+        "apkSha256": "083e08d9e9ee1bac9b9c3a2e136db8cb8623ef2ffba1a7a81dbc4eb354bfd445",
+        "apkBytes": 1942575516,
+        "deltaSha256": "d695c071dfcc0ff100dfaccf7c47d5bff7880a62065ec24d809584ab1688b87b",
+        "deltaBytes": 78170
+      }
+    ]
   },
-  "signature": "yFsOX4UVREYKQkKO5S4rp45eOpq6QBKKWBou7LgCbbu0FMgrA6lXgG6fNurGdqWgExxrmbx0IK61VPqybv1BCQ=="
+  "signature": "IhNBKKaOhkGc32ZPoAQ3NlFeemxDz65ITe/AnYEj00A0+pEuu8323eEUmIxzCGCA6ubj1P1T9S64Iet8iAv6Aw=="
 }
