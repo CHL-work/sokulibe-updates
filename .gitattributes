@@ -1,0 +1,3 @@
+patches/*.bin binary
+patches/*.skd binary
+*.apk binary
