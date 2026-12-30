@@ -1,0 +1,158 @@
+import { readFile } from 'node:fs/promises';
+
+const contact = 'darkdarkbjp@gmail.com';
+
+const texts = {
+  ja: {
+    label: '個人リメイク版　お知らせ', title: 'おかえりなさい！',
+    intro: '『蒼空のリベラシオン』個人リメイク版は、非公式のファン作品です。<br>マルチプレイ用のサーバーも私が個人で運営しています。',
+    detail: '当時の32ビット版を解析し、Android向けに64ビット版を一から作り直しました。<br>解析に使ったデータに欠損があり、一部のステージと数人のキャラクターは未収録です。',
+    bugs: '不具合が残っている場合があります。ご報告はこちらへ',
+    data: '当時のゲームデータが端末に残っている方は、ぜひご連絡ください',
+    closing: 'もう一度、この空での冒険をお楽しみください！',
+  },
+  en: {
+    label: 'Personal Remake', title: 'Welcome back!',
+    intro: 'I made this unofficial remake of Sokulibe as a fan.<br>I also run the multiplayer server myself.',
+    detail: 'I reverse-engineered the original 32-bit game and rebuilt it for 64-bit Android.<br>The backup was incomplete, so some stages and a few characters are missing.',
+    bugs: 'Found a bug? Please email me a description.',
+    data: 'Still have the original game data on your phone? Please get in touch.',
+    closing: 'Enjoy the game!',
+  },
+  'zh-HK': {
+    label: '個人重製版　公告', title: '歡迎返嚟！',
+    intro: '《蒼空のリベラシオン》個人重製版係我自己製作嘅非官方版本。<br>多人遊戲嘅伺服器亦係由我自己營運。',
+    detail: '我用逆向工程分析咗當年嘅 32 位元版，再為 Android 由頭重製咗 64 位元版。<br>由於搵得返嘅遊戲資料唔齊，部分關卡同幾位角色暫時未能收錄。',
+    bugs: '遊戲可能仲有問題，遇到嘅話請電郵畀我',
+    data: '如果你部手機仲有當年嘅遊戲資料，請聯絡我',
+    closing: '玩得開心',
+  },
+};
+
+// Android passes the active app locale. The PC launcher supplies the Windows
+// display language because the bundled emulator has its own fixed locale.
+export function noticeLanguage(preferred, accepted = '') {
+  // An explicitly empty device language means detection failed. Only use the
+  // WebView header for clients that didn't provide a device preference.
+  const primary = (preferred ?? accepted.split(/[,;]/, 1)[0]).trim();
+  if (/^en(?:[-_]|$)/i.test(primary)) return 'en';
+  return /^(zh|yue)(?:[-_]|$)/i.test(primary) ? 'zh-HK' : 'ja';
+}
+
+export async function noticeArt(christmas = false) {
+  try {
+    return await readFile(new URL(christmas ? './notice-christmas.jpg' : './notice-rose.png', import.meta.url));
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+    // Local developer checkout. Packaged clients use the file above.
+    return readFile(new URL(christmas ? '../work/notice/notice-christmas.jpg' :
+      '../work/notice/faces/portraits/un0146_s0031.png', import.meta.url));
+  }
+}
+
+export function bundledNotice(language) {
+  return Object.fromEntries(Object.entries(texts[language]).map(([k, s]) => [k, s.replaceAll('<br>', '\n')]));
+}
+
+const escape = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+  .replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const lines = value => escape(value).replaceAll('\n', '<br>');
+
+function updateBox(lang, update) {
+  if (!update) return '';
+  const android = update.platform === 'android';
+  const label = {
+    ja: android ? 'Android 版の更新があります' : 'Windows 版の更新があります',
+    'zh-HK': android ? 'Android 版有更新' : 'Windows 版有更新',
+    en: android ? 'Android update available' : 'Windows update available',
+  }[lang];
+  const instruction = {
+    ja: '次の起動時に差分を取得できたら「更新をインストール」を選んでください。対象外の版は新しい APK を上書きします。セーブを残すため、アプリは削除しないでください。',
+    'zh-HK': '下次開遊戲下載好更新後，請揀「更新をインストール」。如果版本唔支援差分更新，請直接安裝新版 APK。唔好刪除遊戲，否則會失去存檔。',
+    en: 'If a patch is ready at startup, select “更新をインストール” to install it. Otherwise you can install the new APK over this app. Uninstalling first will erase your save.',
+  }[lang];
+  return `<section class="update"><strong>${label}　${escape(update.version)}</strong><br>${lines(update.note)}${android ? '<br>' + instruction : ''}</section>`;
+}
+
+// This is the data revision, independent of the installed Windows launcher.
+// The browser displays its own version on the start screen.
+function dataRevision(lang) {
+  const platform = typeof process === 'object' && process.platform;
+  if (platform !== 'win32' && platform !== 'android') return '';
+  const label = { ja: 'データ版', 'zh-HK': '遊戲資料版本', en: 'Game data' }[lang];
+  return '<small>' + label + ' ' + (platform === 'win32' ? '0.16.35' : 'v55') + '</small>';
+}
+
+export function noticeHtml(language, view) {
+  const raw = view?.text ?? bundledNotice(language);
+  const t = Object.fromEntries(Object.entries(raw).map(([k, s]) => [k, lines(s)]));
+  const footer = view ? view.footer : { image: 'christmas', alt: 'Merry Christmas.' };
+  const image = footer ? `<img src="/notice/christmas" class="season" width="2560" height="1536" alt="${escape(footer.alt)}">` : '';
+  return `<!doctype html>
+<html lang="${language}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>${t.label}</title>
+<style>
+*{box-sizing:border-box}
+html{background:#16132a;-webkit-text-size-adjust:100%;color:#39281f}
+body{margin:0;padding:.48vw;background:#c49858;min-height:100vh}
+main{border:.22vw solid #56311e;min-height:calc(100vh - .96vw);background:#fcf4e1;box-shadow:inset 0 0 1.4vw rgba(130,82,29,.36)}
+header{height:24.3vw;position:relative;overflow:hidden;background:#13162f;color:#fff8dd;border-bottom:.34vw solid #ad7037;box-shadow:0 .18vw .5vw rgba(77,38,29,.32)}
+header:before,header:after{content:"";position:absolute;inset:0;top:0;bottom:0;left:0;right:0}
+/* Rose in Marigold, original activation portrait 146-S031. */
+header:before{background:url(/notice/rose.png) no-repeat 20.7vw -19.9vw,radial-gradient(ellipse at 57% 50%,#ffe6ce,#ed86ac 15%,#7c2752 42%,#211633 75%);background-size:98vw auto,cover}
+header:after{background:linear-gradient(102deg,#12162d 0%,#202347 30%,rgba(57,24,59,.91) 40%,transparent 61%),linear-gradient(0deg,rgba(60,15,45,.45),transparent 15%)}
+h1,.label,footer{font-family:serif;font-weight:700}
+h1,.label{position:relative;z-index:1;width:48vw;text-align:center}
+.label{padding-top:5.2vw;font-size:2vw;color:#ffdf92;letter-spacing:.18em;text-shadow:0 .18vw .22vw #29120b}
+.label:before,.label:after,footer:before,footer:after{content:"";display:inline-block;vertical-align:middle;height:1px;width:6.5vw;margin:0 1.3vw;background:linear-gradient(90deg,transparent,#e2ad5d)}
+.label:after,footer:after{transform:rotate(180deg)}
+h1{margin:.7vw 0 0 1vw;font-size:4.95vw;line-height:1.45;letter-spacing:.02em;text-shadow:0 .17vw 0 #b77445,0 .4vw .6vw #100411}
+article{padding:1.28vw 3.15vw 1vw;font:1.97vw/1.48 sans-serif;line-break:strict}
+p{margin:0 0 .6vw}
+.news,.update{padding:.7vw 1.2vw;margin:0 0 1vw;overflow-wrap:anywhere;border-left:.45vw solid #c58a3d}
+.news{background:#f5e7ca}
+.update{border-left-color:#a52a20}
+strong{color:#922e22}
+article{overflow-wrap:break-word}
+section{margin:1vw 0 .7vw;border-top:1px solid #c99f60;border-bottom:1px solid #c99f60;background:#fffaf0}
+.row{display:flex;align-items:center;justify-content:space-between;min-height:4.1vw;padding:.45vw 1.3vw .45vw 1.6vw;font-size:1.72vw}
+.row+.row{border-top:1px solid #e3caa1}
+.row:before{content:"";margin-right:1vw;width:.72vw;height:.72vw;background:#ac552f;transform:rotate(45deg);flex-shrink:0}
+span{flex:1}
+b{color:#174e70;font:bold 1.93vw/1.4 sans-serif;-webkit-user-select:all;user-select:all;margin-left:.8vw}
+footer{text-align:center;font-size:2.02vw;color:#85322d}
+.season{display:block;width:100%;height:auto;max-width:145vh;margin:1.35vw auto .55vw;border:1px solid #ad7037}
+/* Chromium 69 on the PC player's software GPU can drop background tiles.
+   Use the game's own black backdrop and high-contrast type on old WebViews. */
+@supports not (aspect-ratio:1 / 1){
+ html,body,main,section{background:#000;color:#fffbf0}
+ body{padding:0}
+ main{border:0;box-shadow:none}
+ section{border-color:#b98c50}
+ .row+.row{border-color:#5a4838}
+ .row:before{background:#e2ad5d}
+ b{color:#9adcf8}
+ footer{color:#ffdd96}
+ .news{background:#231a12}
+ strong{color:#ffce96}
+}
+@media(max-aspect-ratio:17/10){article{padding-top:2vw;font-size:2.04vw}section{margin:1.5vw 0}.row{min-height:4.8vw;font-size:1.8vw}}
+@media(max-aspect-ratio:3/2){article{font-size:2.4vw}.row{font-size:2.15vw}b{font-size:2.22vw}footer{font-size:2.5vw}}
+</style></head>
+<body><main>
+<header><div class="label">${t.label}</div><h1>${t.title}</h1></header>
+<article>
+${updateBox(language, view?.upgrade)}
+${t.news ? '<p class="news">' + t.news + '</p>' : ''}
+<p>${t.intro}</p>
+<p>${t.detail}</p>
+<section>
+<div class="row"><span>${t.bugs}</span><b>${contact}</b></div>
+<div class="row"><span>${t.data}</span><b>${contact}</b></div>
+</section>
+<footer>${t.closing}<br>${dataRevision(language)}</footer>
+${image}
+</article></main></body></html>`;
+}
