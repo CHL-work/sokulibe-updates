@@ -1,8 +1,8 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 6,
-    "published": "2026-12-25",
+    "revision": 7,
+    "published": "2026-12-30",
     "expires": "2031-01-01",
     "notice": {
       "ja": {
@@ -13,7 +13,7 @@
         "bugs": "不具合が残っている場合があります。ご報告はこちらへ",
         "data": "当時のゲームデータが端末に残っている方は、ぜひご連絡ください",
         "closing": "もう一度、この空での冒険をお楽しみください！",
-        "news": "戦闘を再開すると読み込みが100％で止まることがあったため、Android版とWindows版を更新しました。中断した戦闘を続けたい方は、更新後に「復帰」を選んでください。「キャンセル」を選ぶと、その戦闘の進行状況は失われます。\n協力プレイはゲーム内の「イベント」から。「みんなで」で部屋を作り、「ルームを探す」で参加できます。"
+        "news": "起動時に更新を確認するようになりました。対象の更新があれば、必要な分だけ自動でダウンロードします。通信できないときも、今のバージョンでソロを遊べます。"
       },
       "zh-HK": {
         "label": "個人重製版　公告",
@@ -23,7 +23,7 @@
         "bugs": "遊戲可能仲有問題，遇到嘅話請電郵畀我",
         "data": "如果你部手機仲有當年嘅遊戲資料，請聯絡我",
         "closing": "玩得開心",
-        "news": "Android 同 Windows 版都更新咗，修正咗繼續戰鬥時卡喺 100% 嘅問題。想接住上次場戰鬥，更新後請揀「復帰」。揀「キャンセル」會放棄嗰場戰鬥嘅進度。\n想同朋友玩，入遊戲去「イベント」，揀「みんなで」開房，或者揀「ルームを探す」入房。"
+        "news": "而家開遊戲時會檢查更新。如果有適用嘅更新，就會自動下載需要嘅部分。冇網絡都可以用現有版本玩單人模式。"
       },
       "en": {
         "label": "Personal Remake",
@@ -33,7 +33,7 @@
         "bugs": "Found a bug? Please email me a description.",
         "data": "Still have the original game data on your phone? Please get in touch.",
         "closing": "Enjoy the game!",
-        "news": "We updated Android and Windows to fix a freeze at 100% when resuming a battle. Choose 復帰 after updating to keep playing. キャンセル discards that battle’s progress.\nFor co-op, go to イベント in the game. Choose みんなで to host or ルームを探す to join."
+        "news": "The game now checks for updates at startup and downloads just the changes when a patch is available. You can still play solo offline."
       }
     },
     "footer": {
@@ -43,24 +43,24 @@
     },
     "releases": {
       "windows": {
-        "version": "0.16.33",
+        "version": "0.16.35",
         "notes": {
-          "ja": "0.16.33ではランチャーの協力プレイメニューを外しました。接続先は「設定」から変更できます。",
-          "zh-HK": "0.16.33 移除咗啟動器嘅多人遊戲選單。要改伺服器網址可以入「設定」。",
-          "en": "In 0.16.33, co-op starts in the game. You can still change the server URL in Settings."
+          "ja": "0.16.33の方はゲームを閉じ、差分ZIPを今のフォルダーに上書きしてください。次回からは対象の更新を自動取得し、再起動時に反映します。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
+          "zh-HK": "用緊 0.16.33 請先關閉遊戲，將更新 ZIP 解壓並覆蓋原有檔案。之後會自動下載適用嘅更新，重新開遊戲就會套用。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
+          "en": "On 0.16.33, close the game and extract the small update ZIP over your existing files. Future supported updates download automatically and take effect on restart.\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55"
         }
       },
       "android": {
-        "version": "2.1.6-arm64.50",
-        "versionCode": 97,
+        "version": "2.1.6-arm64.55",
+        "versionCode": 102,
         "notes": {
-          "ja": "v50は今のアプリを削除せずに上書きしてください。名前とセーブデータを引き継げます。",
-          "zh-HK": "直接安裝 v50 覆蓋舊版，唔好刪咗原本個 App，咁就可以保留名同存檔。",
-          "en": "Install v50 over your current app to keep your name and save. Do not uninstall first."
+          "ja": "v50の方は「ソクリベ更新 55」で直接v55に更新できます。ゲーム本体は削除しないでください。v54の方は起動時に「更新をインストール」を選んでください。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
+          "zh-HK": "用緊 v50 可以用「ソクリベ更新 55」直接升到 v55。唔好刪除遊戲。v54 就喺開遊戲時揀「更新をインストール」。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
+          "en": "On v50, use the small ソクリベ更新 55 tool to go straight to v55. Keep the original game installed. On v54, select 更新をインストール at startup.\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55"
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "pWQKLFSaRTerqY5X7kGRdgO6DJtBS7c+6ZdWGVe3zwbZSVVi8iJv+Pg50ytuMcPlbwqxYIag1FkuH0b3F1QCDQ=="
+  "signature": "Q2OqIEWdjEwO6EzIUpsqTzEOpIKF6T1xZ2GH7CdaOBYpeYqxnljn0gIkStQe6Jwrn2rby+SI7xz1YRMFWDF3AA=="
 }
