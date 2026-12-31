@@ -1,8 +1,8 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 7,
-    "published": "2026-12-30",
+    "revision": 8,
+    "published": "2026-12-31",
     "expires": "2031-01-01",
     "notice": {
       "ja": {
@@ -13,7 +13,7 @@
         "bugs": "不具合が残っている場合があります。ご報告はこちらへ",
         "data": "当時のゲームデータが端末に残っている方は、ぜひご連絡ください",
         "closing": "もう一度、この空での冒険をお楽しみください！",
-        "news": "起動時に更新を確認するようになりました。対象の更新があれば、必要な分だけ自動でダウンロードします。通信できないときも、今のバージョンでソロを遊べます。"
+        "news": "Windows版とWeb版で「双刃携えし新緑の風」に挑戦できるようになりました。バナー画像が残っていないイベントには、遊べる中で最も難しいステージの標的を表示します。"
       },
       "zh-HK": {
         "label": "個人重製版　公告",
@@ -23,7 +23,7 @@
         "bugs": "遊戲可能仲有問題，遇到嘅話請電郵畀我",
         "data": "如果你部手機仲有當年嘅遊戲資料，請聯絡我",
         "closing": "玩得開心",
-        "news": "而家開遊戲時會檢查更新。如果有適用嘅更新，就會自動下載需要嘅部分。冇網絡都可以用現有版本玩單人模式。"
+        "news": "Windows 版同網頁版而家可以挑戰「双刃携えし新緑の風」。冇原裝橫幅嘅活動會顯示可以挑戰嘅最高難度關卡入面嘅討伐目標。"
       },
       "en": {
         "label": "Personal Remake",
@@ -33,7 +33,7 @@
         "bugs": "Found a bug? Please email me a description.",
         "data": "Still have the original game data on your phone? Please get in touch.",
         "closing": "Enjoy the game!",
-        "news": "The game now checks for updates at startup and downloads just the changes when a patch is available. You can still play solo offline."
+        "news": "On Windows and the web, you can now play 双刃携えし新緑の風. Events with missing banners show the targets from the hardest playable stage."
       }
     },
     "footer": {
@@ -43,24 +43,24 @@
     },
     "releases": {
       "windows": {
-        "version": "0.16.35",
+        "version": "0.16.36",
         "notes": {
-          "ja": "0.16.33の方はゲームを閉じ、差分ZIPを今のフォルダーに上書きしてください。次回からは対象の更新を自動取得し、再起動時に反映します。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
-          "zh-HK": "用緊 0.16.33 請先關閉遊戲，將更新 ZIP 解壓並覆蓋原有檔案。之後會自動下載適用嘅更新，重新開遊戲就會套用。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
-          "en": "On 0.16.33, close the game and extract the small update ZIP over your existing files. Future supported updates download automatically and take effect on restart.\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55"
+          "ja": "0.16.33の方は先に0.16.35へ更新してください。0.16.35ではゲームとランチャーを閉じ、差分ZIP内のSokulibeフォルダーの中身を今のゲームフォルダーに上書きしてください。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v56",
+          "zh-HK": "0.16.33 請先升到 0.16.35。用緊 0.16.35 請先關閉遊戲同啟動器，將更新 ZIP 入面 Sokulibe 資料夾嘅內容複製到原本嘅遊戲資料夾，覆蓋同名檔案。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v56",
+          "en": "Update 0.16.33 to 0.16.35 first. On 0.16.35, close the game and launcher, then copy the contents of the Sokulibe folder in the update ZIP over your existing files.\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v56"
         }
       },
       "android": {
         "version": "2.1.6-arm64.55",
         "versionCode": 102,
         "notes": {
-          "ja": "v50の方は「ソクリベ更新 55」で直接v55に更新できます。ゲーム本体は削除しないでください。v54の方は起動時に「更新をインストール」を選んでください。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
-          "zh-HK": "用緊 v50 可以用「ソクリベ更新 55」直接升到 v55。唔好刪除遊戲。v54 就喺開遊戲時揀「更新をインストール」。\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55",
-          "en": "On v50, use the small ソクリベ更新 55 tool to go straight to v55. Keep the original game installed. On v54, select 更新をインストール at startup.\ngithub.com/CHL-work/sokulibe-updates/releases/tag/native-v55"
+          "ja": "v54では起動時に「更新をインストール」を選べます。手動で更新する場合は、今のアプリを削除せずにAPKを上書きしてください。",
+          "zh-HK": "v54 可以喺開遊戲時揀「更新をインストール」。手動更新請直接覆蓋安裝 APK，唔好刪除原本個遊戲。",
+          "en": "On v54, select 更新をインストール at startup. For a manual update, install the APK over the existing game to keep your save."
         }
       }
     },
     "eventReleaseDates": {}
   },
-  "signature": "Q2OqIEWdjEwO6EzIUpsqTzEOpIKF6T1xZ2GH7CdaOBYpeYqxnljn0gIkStQe6Jwrn2rby+SI7xz1YRMFWDF3AA=="
+  "signature": "jVaXS+3O0TQ+iKw2XeRQfrsUoVzweKrBt2PR7x+LF1YYJMMGREfl6EmPeQsibBDSeNXXlgkdmsKk9ZwTs1/JCw=="
 }
